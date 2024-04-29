@@ -1,0 +1,27 @@
+Here you'll find a series of short video guides about basic Hemis wallet operations, courtesy of our dearest akcryptoguy. More videos will be added in the future.
+
+===How to backup your Hemis Wallet===
+
+https://youtu.be/r4ewBctx1J8
+
+===How to restore a backup of your Hemis Wallet===
+
+https://youtu.be/8KlrZ-jIM9M
+
+===How to encrypt your Hemis Wallet===
+
+https://youtu.be/OmDi7ozK5k4
+
+===How to hot stake in Hemis desktop wallet===
+
+https://youtu.be/JwMRdkHOu0Q
+
+===How to switch from cold staking to hot staking===
+
+https://youtu.be/qMkk22TFdTM
+
+===How to properly pronounce Hemis in English===
+
+''Coming soon''
+
+Stay tuned for more tutorials!

@@ -1,0 +1,50 @@
+This is a short guide on how to install Hemis from the command line on most Linux distributions.
+
+== VPS ==
+
+We made a simple script that will install and launch Hemis on a standard (Ubuntu) linux VPS. 
+
+It can be found here: https://raw.githubusercontent.com/Hemis-Blockchain/Hemis/main/vps-install.sh
+
+The script assumes you are running as root on a clean (Ubuntu) VPS. To install Hemis, run the following command:
+
+ wget https://raw.githubusercontent.com/Hemis-Blockchain/Hemis/main/vps-install.sh && bash vps-install.sh
+
+Hemis will automatically install and start up.
+
+== Raspberry PI / Other distributions ==
+
+If you are not installing as root on a clean (Ubuntu) VPS. The script will not work and you will need to install manually.
+
+First, determine what version of Hemis you need. For most distributions <code>Hemis-Linux.zip</code> will work fine. For a 32bit Raspberry PI you will need <code>Hemis-Arm32.zip</code>. For a 64bit Raspberry PI you'll need <code>Hemis-AArch.zip</code>.
+
+First, we make sure we have <code>unzip</code> installed: 
+ sudo apt install unzip -y
+
+Now we download the correct version, unzip it and move it as to locally install. Change the download link and zip file name to the version you need:
+
+ wget --quiet https://github.com/Hemis-Blockchain/Hemis/releases/latest/download/Hemis-Linux.zip && sudo unzip Hemis-Linux.zip -d /usr/local/bin
+
+We also need <code>Hemis-params</code> and put it in the correct folder:
+
+ wget --quiet https://github.com/Hemis-Blockchain/Hemis/releases/latest/download/Hemis-params.zip && unzip Hemis-params.zip -d ~/.Hemis-params
+
+To make life easier for our future selves we'll pre-make the data folder and add a hemis.conf file:
+
+ mkdir -p ~/.Hemis
+
+ echo "daemon=1" > ~/.Hemis/Hemis.conf
+
+Now clean up the zip files we downloaded:
+
+ rm Hemis-Linux.zip && rm Hemis-params.zip
+
+And start Hemis:
+
+ Hemisd
+
+== Usage ==
+
+If you followed this guide you can start Hemis by typing <code>Hemisd</code>. To interact with the client you will need to use <code>Hemis-cli</code>. I.E. <code>Hemis-cli getinfo</code>. For a full list of available commands, please use <code>Hemis-cli help</code> or refer to the [[API Calls List|API Calls List]].
+
+
