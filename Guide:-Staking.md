@@ -123,8 +123,6 @@ This will send a very simple contract to the network. It says that your delegate
 
 **Step 4:**
 
-Step 4:
-
 We’ll need to let the delegate (your VPS) know that it is OK to stake your tokens.
 
 For this, go to `COLD STAKING`, click on `Staker`, click on whats listed under `Delegated balance history` and copy the address.
