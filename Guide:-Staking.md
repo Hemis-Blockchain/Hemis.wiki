@@ -18,7 +18,7 @@ Staking is easy! All you need to do is leave your wallet open (preferably 24/7) 
 
 Your tokens will need 300 confirmations before staking will start. This will take a minimum of 6 hours…please be patient! Your wallet does not have to be open while these confirmations happen but you will need to have your wallet synchronized and unlocked to receive staking payments.
 
-## Local Cold Wallet with Friend or Service Provider (cold staking/delegated staking)
+## Local Cold Wallet -> Delegate (Friend or Service) 
 
 The second option is a solution for people that cannot keep their machine online and still want to stake. Cold staking (or delegated staking) allows you to have someone else stake on your behalf using the tokens in your offline (cold) wallet. Since you keep control over your tokens, this method is also 100% safe. Your delegate (the one that stakes on behalf of you) needs to be online 24/7 though for this method to have merit.
 
@@ -55,3 +55,82 @@ Coin Holder (cold wallet): Create a Delegation Contract
 
 Delegate (hot wallet)
 1. Accept the delegation by whitelisting the Coin Holder (cold wallet)
+
+**Part 3: Monitoring and Managing**
+
+Coin Holder:
+1. Monitor Staking Activity: Use your wallet to track the staking process and rewards.
+2. Withdraw Rewards: You can spend your rewards at any time without affecting the staked amount or the staking process.
+3. Cold staked tokens are not locked. You can spend them anytime but this will break the delegate contract.
+
+Delegate:
+1. Ensure Wallet Connectivity: Keep your wallet connected to the internet and running. Regularly check to ensure it is staking correctly and not experiencing any issues.
+2. Communicate with the Coin Holder: Update the coin holder on the staking performance and any potential issues with the wallet or network.
+
+**Part 4: Security and Best Practices**
+
+* Trust and Communication: While staked coins are not risked, cold staking still relies on trust between the coin holder and the staker. Maintain open lines of communication and ensure both parties are clear on expectations and responsibilities.
+* Security Measures: Both parties should practice good security hygiene, such as using strong, unique passwords for their wallets and keeping their backup phrases secure and private.
+* Regular Updates: Ensure both wallets are kept up to date with the latest software versions to benefit from security patches and new features.
+
+## Local Cold Wallet -> Self Hosted VPS
+
+If you don't have anyone to delegate your cold staking to, or you want to be in control yourself, you can use a VPS to act as a delegate for you. It is the same method as described above. But here we'll make our own delegate on a VPS while our coins stay in our own cold wallet.
+
+**Step 1 (Check your local wallet):**
+
+Ensure that the wallet that contains your Hemis tokens is open and syncronised.
+
+**Step 2 (Setup your VPS):**
+
+Start a VPS instance with your chosen provider. You’ll need 1GB of memory and Ubuntu 22 or 23.
+
+Log in to your VPS and paste the following command:
+`wget https://raw.githubusercontent.com/Hemis-Blockchain/Hemis/main/vps-install.sh && bash vps-install.sh`
+
+This will install the latest version of Hemis onto your VPS. Wait for it to finish.
+You should see a message:
+`Hemis server starting`
+
+Give it 5 minutes to download the blockchain and synchronize.
+
+Then, still on your VPS, type
+`Hemis-cli getnewstakingaddress`
+
+This will return a Hemis Staking address. Copy this and save it.
+
+**Step 3:**
+
+Go back to your local Hemis wallet on your computer. Here, click the snowflake on the top-right (cold-staking enabled). 
+
+![](https://hemis.tech/wp-content/uploads/2024/02/image-6.png)
+
+This will open a new button in your wallet menu on the bottom left called `COLD STAKING`. Click that.
+
+![](https://hemis.tech/wp-content/uploads/2024/02/image-7.png)
+
+In the field `Cold Staking Address` you will paste the address we got in step 2.
+
+Next to it you’ll fill in the amount of tokens you want to stake.
+
+You can leave the `Label` and `Owner` address boxes empty.
+
+Now click `Delegate`.
+
+This will send a very simple contract to the network. It says that your delegate (your VPS) can stake on behalf of your (cold wallet) tokens.
+
+**Step 4:**
+
+Step 4:
+
+We’ll need to let the delegate (your VPS) know that it is OK to stake your tokens.
+
+For this, go to `COLD STAKING`, click on `Staker`, click on whats listed under `Delegated balance history` and copy the address.
+
+Next, go to your VPS and type:
+`Hemis-cli delegatoradd <ADDRESS>`
+
+Paste in the address we just copied instead of <ADDRESS>. The VPS will return
+`true`
+
+Your VPS is now staking on behalf of your cold wallet. It will take 300 confirmations for the cold staking to become active.
