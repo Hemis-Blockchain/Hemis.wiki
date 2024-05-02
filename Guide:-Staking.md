@@ -109,7 +109,7 @@ This will open a new button in your wallet menu on the bottom left called `COLD 
 
 ![](https://hemis.tech/wp-content/uploads/2024/02/image-7.png)
 
-On this page you will paste the address we got in step 2 into the field `Cold Staking Address`
+On the next page you will paste the address we got in step 2 into the field `Cold Staking Address`
 
 Next to it you’ll fill in the amount of tokens you want to stake.
 
