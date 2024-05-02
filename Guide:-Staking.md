@@ -132,7 +132,7 @@ For this, go to `COLD STAKING`, click on `Staker`, click on whats listed under `
 Next, go to your VPS and type:
 `Hemis-cli delegatoradd <ADDRESS>`
 
-Paste in the address we just copied instead of <ADDRESS>. The VPS will return
+Paste in the address we just copied instead of `<ADDRESS>`. The VPS will return
 `true`
 
 Your VPS is now staking on behalf of your cold wallet. It will take 300 confirmations for the cold staking to become active.
