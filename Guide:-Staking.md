@@ -15,3 +15,21 @@ A Hot Wallet is a wallet that is connected to the network (24/7). A Cold Wallet 
 Staking is easy! All you need to do is leave your wallet open (preferably 24/7) and ensure that your wallet is unlocked for staking by choosing this option from the top right hand corner of the wallet.
 
 ![](https://hemis.tech/wp-content/uploads/2024/02/image-5.png)
+
+Your tokens will need 300 confirmations before staking will start. This will take a minimum of 6 hours…please be patient! Your wallet does not have to be open while these confirmations happen but you will need to have your wallet synchronized and unlocked to receive staking payments.
+
+## Local Cold Wallet with Friend or Service Provider (cold staking/delegated staking)
+
+The second option is a solution for people that cannot keep their machine online and still want to stake. Cold staking (or delegated staking) allows you to have someone else stake on your behalf using the tokens in your offline (cold) wallet. Since you keep control over your tokens, this method is also 100% safe. Your delegate (the one that stakes on behalf of you) needs to be online 24/7 though for this method to have merit.
+
+**Part 1: Preparation**
+
+Coin holder (cold wallet)
+1. Synchronize your wallet. Your wallet will need to be online and synchronized to set up cold staking.
+2. Familiarize yourself with cold (delegated) staking. 
+
+Delegate (hot wallet)
+1. Install the latest version of the Hemis wallet and complete the initial setup if you haven’t done so already. Your wallet must remain online 24/7 to stake effectively.
+2. Generate a Staking Address: Within the wallet, generate a new address dedicated to staking. This address will be used to receive the delegation from the coin holder. To do this, enable the cold staking menu by clicking the snowflake in the top right hand corner of the wallet.
+![](https://hemis.tech/wp-content/uploads/2024/02/image-9.png)
+
