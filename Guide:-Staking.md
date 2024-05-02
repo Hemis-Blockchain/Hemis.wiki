@@ -109,13 +109,15 @@ This will open a new button in your wallet menu on the bottom left called `COLD 
 
 ![](https://hemis.tech/wp-content/uploads/2024/02/image-7.png)
 
-In the field `Cold Staking Address` you will paste the address we got in step 2.
+On this page you will paste the address we got in step 2 into the field `Cold Staking Address`
 
 Next to it you’ll fill in the amount of tokens you want to stake.
 
 You can leave the `Label` and `Owner` address boxes empty.
 
 Now click `Delegate`.
+
+![](https://hemis.tech/wp-content/uploads/2024/02/image-8.png)
 
 This will send a very simple contract to the network. It says that your delegate (your VPS) can stake on behalf of your (cold wallet) tokens.
 
