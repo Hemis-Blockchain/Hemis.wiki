@@ -1,3 +1,5 @@
+**REMINDER: PLEASE ENSURE THAT YOU ENCRYPT YOUR WALLET AND KEEP A COPY OF YOUR PASSWORD AND WALLET.DAT IN A SAFE PLACE. IF YOU LOSE THESE, YOU LOSE YOUR TOKENS.**
+
 There are three main ways to stake your Hemis tokens.
 
 | Type  | Who is this for? |
