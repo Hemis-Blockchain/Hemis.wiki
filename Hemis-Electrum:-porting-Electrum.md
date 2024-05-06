@@ -14,10 +14,10 @@ This resulted in a headache of its own. My solution for this was to do the same 
 
 Along came these awesome tools to help get this done:
 
-    cibuildwheel
-        This is an awesome build tool that uses docker containers to provide a generic environment and tooling to allow for wheels built to be compatible with many os’s including: Windows, OSX and Linux for various architectures. Important for us since electrum is cross platform
-    Github Actions
-        Who doesn’t love fast builds on many architectures?
+* cibuildwheel
+This is an awesome build tool that uses docker containers to provide a generic environment and tooling to allow for wheels built to be compatible with many os’s including: Windows, OSX and Linux for various architectures. Important for us since electrum is cross platform
+* Github Actions
+Who doesn’t love fast builds on many architectures?
 
 And finally, the headache of the issue. Hemis has varying block structures in the early blocks which raises an issue of its own. Electrum’s standard protocol sends a chunk of blocks as a single combined hex string so how are we to determine what the header size is?
 
