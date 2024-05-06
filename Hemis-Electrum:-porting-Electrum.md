@@ -1,4 +1,4 @@
-Porting Electrum for Hemis is far from straightforward. This article is based on a blog post by ahmedbodi, who was instrumental in getting Electrum to work for Hemis. The original blog post can be found here: https://it4f.co.uk/2024/05/05/porting-electrum-to-hemis/
+Porting Electrum for Hemis is far from straightforward. This article is based on a blog post by @ahmedbodi, who was instrumental in getting Electrum to work for Hemis. The original blog post can be found here: https://it4f.co.uk/2024/05/05/porting-electrum-to-hemis/
 
 ## Porting Electrum to Hemis
 
