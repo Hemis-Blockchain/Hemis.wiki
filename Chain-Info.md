@@ -1,5 +1,7 @@
 ## General
 
+|what|what|
+|---|---|
 |Blockchain Type     |   UTXO
 |Blockchain Tier    |    Layer 1
 |Consensus Mechanism |   PoW for first 499 blocks switching to PoS2 at block 500.
