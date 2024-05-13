@@ -1,6 +1,6 @@
 ## General
 
-|what|what|
+|type|description|
 |---|---|
 |Blockchain Type     |   UTXO
 |Blockchain Tier    |    Layer 1
@@ -16,12 +16,13 @@
 
 ## Tokenomics and Distribution
 
-Maximum Supply                        30,000,000 after 10 years
-Privately held tokens @ launch (early supporters)    200,000
-Founder tokens @ launch                    600,000
-Year 1 dev fund                         300,000    (paid in monthly installments over 12 months)
-Tokens airdropped to community                ?
-Circulating supply @ launch                ?
+|type|description|
+|---|---|
+
+|Maximum Supply          |              30,000,000 after 10 years
+|Privately held tokens @ launch (early supporters)  |  200,000
+|Founder tokens @ launch    |                600,000
+|Year 1 dev fund         |                300,000    (paid in monthly installments over 12 months)
 
 ## Block Rewards
 
