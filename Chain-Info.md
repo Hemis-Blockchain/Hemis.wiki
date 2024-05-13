@@ -16,6 +16,8 @@
 
 ## Tokenomics and Distribution
 
+|type|description|
+|---|---|
 |Maximum Supply          |              30,000,000 after 10 years
 |Privately held tokens @ launch (early supporters)  |  200,000
 |Founder tokens @ launch    |                600,000
