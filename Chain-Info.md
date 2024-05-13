@@ -27,7 +27,6 @@
 
 |Pre DAO|Post DAO|
 |---|---|
-
 |Ordinary Staking Rewards    45% | 40%
 |Gamemaster block reward     55% | 50%
 |DAO Budget 0%| 10%
