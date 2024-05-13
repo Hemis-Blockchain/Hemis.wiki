@@ -25,14 +25,9 @@
 
 ## Block Rewards
 
-Block Reward Breakdown Pre-DAO
+|Pre DAO|Post DAO|
+|---|---|
 
-Ordinary Staking Rewards    45%
-Gamemaster block reward        55%
-
-Block Reward Breakdown Post-DAO
-
-Ordinary Staking Rewards    40%
-Gamemaster block reward        50%
-DAO budget            10%
-
+Ordinary Staking Rewards    45% | 40%
+Gamemaster block reward     55% | 50%
+DAO Budget 0%| 10%
