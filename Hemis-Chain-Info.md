@@ -22,6 +22,7 @@
 |Privately held tokens @ launch (early supporters)  |  200,000
 |Founder tokens @ launch    |                600,000
 |Year 1 dev fund         |                300,000    (paid in monthly installments over 12 months)
+|Airdrop (initial airdrop plus staking bonus) |  1,143,000
 
 ## Block Rewards
 
