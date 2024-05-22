@@ -26,6 +26,8 @@
 
 ## Block Rewards
 
+Before Gamemasters come online, 100% of rewards go to staking.
+
 |Pre DAO|Post DAO|
 |---|---|
 |Ordinary Staking Rewards    45% | 40%
