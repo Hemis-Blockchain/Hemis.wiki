@@ -26,7 +26,7 @@
 
 ## Block Rewards
 
-Before Gamemasters come online, 100% of rewards go to staking.
+Before the launch of the Gamemasters and DAO budget, 100% of the block rewards go to staking.
 
 |Pre DAO|Post DAO|
 |---|---|
