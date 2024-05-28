@@ -16,7 +16,7 @@ You can install Electrum Hemis by downloading the correct installer for your sys
 
 [https://github.com/Hemis-Blockchain/electrum-hemis/releases](https://github.com/Hemis-Blockchain/electrum-hemis/releases)
 
-For Windows: download the windows file, open the .zip and run the setup.exe. You can install it alongside Hemis Core.
+For Windows: download the setup.exe. You can install it alongside Hemis Core.
 
 Upon opening Electrum Hemis you will be asked to make a new wallet. You don't need to change anything in this screen. Just press 'Next'.
 
