@@ -8,7 +8,7 @@ The Electrum infrastructure offers a lot beyond the basic light wallet. It will 
 
 # Should I download this wallet?
 
-If you want to try it out: sure. The standalone wallet is very basic, and only supports basic transactions. You will not be able to stake, run Gamemasters or participate in the DAO through the Electrum wallet. However, since it is a light wallet it can be very useful for people with limiations in terms of hardware or internet connection.
+If you want to try it out: sure. The standalone wallet is very basic, and only supports basic transactions. You will not be able to stake, run Gamemasters or participate in the DAO through the Electrum wallet. However, since it is a light wallet it can be very useful for people with limitations in terms of hardware or internet connection.
 
 # How do I install it and how does it work?
 
@@ -38,7 +38,7 @@ We will now be asked to enter a password to encrypt our wallet. If you chose to 
 
 ![](http://hemis.tech/wp-content/uploads/2024/05/electrum6.png)
 
-Congratulations, you are now running Electrum Hemis. You'll notice that the wallet is already synced by the time you complete the setup. The wallet is very basic and straightforward. Make sure to make tabs visible under 'View'. You can find your receiving addresses under 'Addresses'.
+Congratulations!, you are now running Electrum Hemis. You'll notice that the wallet is already synced by the time you complete the setup. The wallet is very basic and straightforward. Make sure to make tabs visible under 'View'. You can find your receiving addresses under 'Addresses'.
 
 ![](http://hemis.tech/wp-content/uploads/2024/05/electrum7.png)
 
@@ -46,4 +46,4 @@ For a full and detailed explanation of all the functionality of the Electrum wal
 
 [https://electrum.readthedocs.io/en/latest/](https://electrum.readthedocs.io/en/latest/)
 
-Please note that this is documentation for Electrum Bitcoin. And not all of the functionality described in the official documentation is available for Electrum Hemis.
+Please note that this is documentation for Electrum Bitcoin. Not all of the functionality described in the official documentation is available for Electrum Hemis.
