@@ -8,7 +8,7 @@ The Electrum infrastructure offers a lot beyond the basic light wallet. It will 
 
 # Should I download this wallet?
 
-If you want to try it out: sure. The standalone wallet is very basic, and only supports basic transactions. You will not be able to stake, run Gamemasters or participate in the DAO through the Electrum wallet. However, since it is a light wallet it can be very useful for people with limitations in terms of hardware or internet connection.
+If you want to try it out: sure. Its is not intended as a replacement for the Hemis Core wallet though. The Electrum Hemis wallet is very basic, and only supports basic transactions. You will not be able to stake, run Gamemasters or participate in the DAO through the Electrum wallet. However, since it is a light wallet it can be very useful for people with limitations in terms of hardware or internet connection.
 
 # How do I install it and how does it work?
 
