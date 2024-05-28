@@ -14,7 +14,7 @@ If you want to try it out: sure. Its is not intended as a replacement for the He
 
 You can install Electrum Hemis by downloading the correct installer for your system here:
 
-[https://github.com/Hemis-Blockchain/electrum-hemis/actions/runs/9260071656](https://github.com/Hemis-Blockchain/electrum-hemis/actions/runs/9260071656)
+[https://github.com/Hemis-Blockchain/electrum-hemis/releases](https://github.com/Hemis-Blockchain/electrum-hemis/releases)
 
 For Windows: download the windows file, open the .zip and run the setup.exe. You can install it alongside Hemis Core.
 
