@@ -12,7 +12,11 @@ If you want to try it out: sure. The standalone wallet is very basic, and only s
 
 # How do I install it and how does it work?
 
-You can install Electrum Hemis by downloading the correct installer for your system here (LINK). For Windows: download the .zip file and run the setup.exe. You can install it alongside Hemis Core.
+You can install Electrum Hemis by downloading the correct installer for your system here:
+
+[https://github.com/Hemis-Blockchain/electrum-hemis/actions/runs/9260071656](https://github.com/Hemis-Blockchain/electrum-hemis/actions/runs/9260071656)
+
+For Windows: download the windows file, open the .zip and run the setup.exe. You can install it alongside Hemis Core.
 
 Upon opening Electrum Hemis you will be asked to make a new wallet. You don't need to change anything in this screen. Just press 'Next'.
 
