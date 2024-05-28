@@ -12,10 +12,38 @@ If you want to try it out: sure. The standalone wallet is very basic, and only s
 
 # How do I install it and how does it work?
 
-You can install Electrum Hemis by downloading the correct installer for your system here (LINK). You can install it alongside Hemis Core.
+You can install Electrum Hemis by downloading the correct installer for your system here (LINK). For Windows: download the .zip file and run the setup.exe. You can install it alongside Hemis Core.
 
-Upon opening Electrum Hemis you will be asked to make a new wallet. You don't need to change anything in this screen. Just press 'next'
+Upon opening Electrum Hemis you will be asked to make a new wallet. You don't need to change anything in this screen. Just press 'Next'.
 
 ![](http://hemis.tech/wp-content/uploads/2024/05/electrum1.png)
 
-Electrum Hemis uses deterministic keys, which means you can create and restore a wallet from a seed phrase. Please follow the instructions carefully and BACK UP YOUR SEEDPHRASE. So unlike Hemis Core, there is no need to back up your wallet.dat (as long as you back up your seedphrase)
+On the next screen you can again leave the default selection and press 'Next'.
+
+![](http://hemis.tech/wp-content/uploads/2024/05/electrum2.png)
+
+Again, we leave the default selection on this screen and press 'Next'.
+
+![](http://hemis.tech/wp-content/uploads/2024/05/electrum3.png)
+
+Electrum Hemis uses deterministic keys, which means you can create and restore a wallet from a seed phrase. Please follow the instructions carefully and **BACK UP YOUR SEEDPHRASE**. Without this seedphrase, you may lose access to any funds you store on the Electrum Hemis wallet. Press 'Next'.
+
+![](http://hemis.tech/wp-content/uploads/2024/05/electrum4.png)
+
+The next screen will check that you backed up your seedphrase correctly. Enter the words you have backed up and press 'Next'.
+
+![](http://hemis.tech/wp-content/uploads/2024/05/electrum5.png)
+
+We will now be asked to enter a password to encrypt our wallet. If you chose to encrypt your wallet, please back up your password as well. Press 'Finish'
+
+![](http://hemis.tech/wp-content/uploads/2024/05/electrum6.png)
+
+Congratulations, you are now running Electrum Hemis. You'll notice that the wallet is already synced by the time you complete the setup. The wallet is very basic and straightforward. Make sure to make tabs visible under 'View'. You can find your receiving addresses under 'Addresses'.
+
+![](http://hemis.tech/wp-content/uploads/2024/05/electrum7.png)
+
+For a full and detailed explanation of all the functionality of the Electrum wallet we'd like to refer you to the official Electrum documentation over at:
+
+[https://electrum.readthedocs.io/en/latest/](https://electrum.readthedocs.io/en/latest/)
+
+Please note that this is documentation for Electrum Bitcoin. And not all of the functionality described in the official documentation is available for Electrum Hemis.
