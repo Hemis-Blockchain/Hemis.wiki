@@ -337,9 +337,9 @@ Then the importsaplingviewingkey can be used with this output. Requires wallet p
 |-
 | <code>sendtoaddress</code> || &lt;hemisaddress&gt; &lt;amount&gt; [comment] [comment-to] || Send an amount to a given address. &lt;amount&gt; is a real and is rounded to 8 decimal places. Returns the transaction ID &lt;txid&gt; if successful. || Y
 |-
-| <code>setautocombinetreshold</code> || &lt;enable&gt; [&lt;amount&gt;] || This will set the auto-combine threshold value. Wallet will automatically monitor for any coins with value below the threshold amount, and combine them if they reside with the same Hemis address. When auto-combine runs it will create a transaction, and therefore will be subject to transaction fees. || ?
+| <code>setautocombinetreshold</code> || &lt;enable&gt; [&lt;amount&gt;] || This will set the auto-combine threshold value. Wallet will automatically monitor for any coins with value below the threshold amount, and combine them if they reside with the same Hemis address. When auto-combine runs it will create a transaction, and therefore will be subject to transaction fees. || Y
 |-
-| <code>sethdseed</code> || [newkeypool &lt;seed&gt;] || ????? || ?
+| <code>sethdseed</code> || [newkeypool &lt;seed&gt;] || Set or generate a new HD wallet seed. Non-HD wallets will not be upgraded to being a HD wallet. Wallets that are already HD will have a new HD seed set so that new keys added to the keypool will be derived from this new seed. Note that you will need to MAKE A NEW BACKUP of your wallet after setting the HD wallet seed. Requires wallet passphrase to be set with walletpassphrase call if wallet is encrypted. || Y
 |-
 | <code>setlabel</code> || &lt;hemisaddress&gt; &lt;label&gt; || Sets the label associated with the given address. Assigning an address that is already assigned to the same label will create a new address associated with that label. || N
 |-
