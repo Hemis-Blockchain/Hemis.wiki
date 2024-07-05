@@ -4,7 +4,7 @@ Hemis API call list (as of version 1.1.1)
 
 === Listing my Hemis addresses ===
 
-Listing the Hemis [[address|addresses]] in your wallet is easily done via ''listreceivedbyaddress''. It normally lists only addresses which already have received transactions, however you can list all the addresses by setting the first argument to 0, and the second one to true.
+Listing the Hemis [[address|addresses]] in your (wallet) is easily done via ''listreceivedbyaddress''. It normally lists only addresses which already have received transactions, however you can list all the addresses by setting the first argument to 0, and the second one to true.
 
 [[labels explained|Labels]] are used to organize addresses.
 
@@ -41,8 +41,7 @@ Required arguments are denoted inside &lt; and &gt; Optional arguments are insid
 |-
 | <code>getrawmempool</code> || [verbose] || Returns all transaction ids in memory pool as a json array of string transaction ids. || N
 |-
-| <code>getsupplyinfo</code> || [force_update] || return the last cached money supply
-(sum of spendable transaction outputs) and the height of the chain when it was last updated || N
+| <code>getsupplyinfo</code> || [force_update] || return the last cached money supply (sum of spendable transaction outputs) and the height of the chain when it was last updated || N
 |-
 | <code>gettxout</code> || &lt;txid&gt; &lt;n&gt; [includemempool=true] || Returns details about an unspent transaction output. || N
 |-
