@@ -282,7 +282,38 @@ Then the importsaplingviewingkey can be used with this output. Requires wallet p
 |-
 | <code>importaddress</code> || &lt;address&gt; [label] [rescan=true] || Adds an address or script (in hex) that can be watched as if it were in your wallet but cannot be used to spend. || Y
 |-
-|
+| <code>importmulti/code> || &lt;requests&gt; [options] || ??????? || Y
+|-
+| <code>importprivkey</code> || &lt;hemisPrivkey&gt; [label] [rescan=true] [is_staking_address=true] || Adds a private key (as returned by dumpprivkey) to your wallet. || Y
+|-
+| <code>importpubkey</code> || &lt;hemisPubkey&gt; [label] [rescan=true] || Adds a public key to your wallet. || ?
+|-
+| <code>importwallet</code> || &lt;filename&gt; || Imports keys from a wallet dump file (see dumpwallet). || Y
+|-
+| <code>keypoolrefill</code> || &lt;newsize&gt; || Fills the keypool. || Y
+|-
+| <code>listaddressgroupings</code> || &nbsp; || Returns all addresses in the wallet and info used for coincontrol. || N
+|-
+| <code>listcoldutxos</code> || [not_whitelisted || ???????? || N
+|-
+| <code>listdelegators</code> || [blacklist] || ???????????? || N
+|-
+| <code>listlabels</code> || [ &lt;purpose&gt; || ? || ?
+|-
+| <code>listlockunspent</code> || &nbsp; || Returns list of temporarily unspendable outputs. || N
+|-
+| <code>listreceivedbyaddress</code> || [minconf=1] [includeempty=false] [includeWatchonly=false] || List balances by receiving address. || N
+|-
+| <code>listreceivedbylabel</code> || [minconf=1] [includeempty=false] [includeWatchonly=false] || List balances by label. || N
+|-
+| <code>listreceivedbyshieldaddress</code> || &lt;address&gt; [minconf=1] || ?????????????? || N
+|-
+| <code>listshieldaddress</code> || [include_watchonly] || ?????????????? || N
+|-
+| <code>listshieldunspent</code> || [minconf=1] [maxconf=1] [include_watchonly] [&lt;shieldaddress&gt;,...] || ?????????????? || N
+|-
+| <code>listsinceblock</code> || [blockhash] [target-confirmations] [includeWatchonly=false] || Get all transactions in blocks since block [blockhash], or all transactions if omitted. || N
+|-
 
 ==Error Codes==
 
