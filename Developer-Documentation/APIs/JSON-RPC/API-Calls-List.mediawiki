@@ -204,6 +204,64 @@ for which the estimate is valid. || N
 |-
 | <code>verifymessage</code> || &lt;hemisaddress&gt; &lt;signature&gt; &lt;message&gt; || Verify a signed message. || N
 |-
+!colspan="4" | Wallet
+|-
+| <code>abandontransaction</code> || &lt;txid&gt; || Mark in-wallet transaction "txid" as abandoned. This will mark this transaction and all its in-wallet descendants as abandoned which will allow for their inputs to be respent. It can be used to replace "stuck" or evicted transactions. It only works on transactions which are not included in a block and are not currently in the mempool. It has no effect on transactions which are already abandoned. || Y/N
+|-
+| <code>abortrescan</code> || &nbsp; || ??????????? || Y/N
+|-
+| <code>addmultisigaddress</code> || &lt;nrequired&gt; &lt;'["key",...]'&gt; [label] || Add a nrequired-to-sign multisignature address to the wallet.
+Each key is a Hemis address or hex-encoded public key. If 'label' is specified, assign address to that label. || Y/N
+|-
+| <code>backupwallet</code> || &lt;destination&gt; || Safely copies wallet.dat to destination, which can be a directory or a path with filename. || N
+|-
+| <code>bip38decrypt</code> || &lt;hemisaddress&gt; &lt;passphrase&gt; || Decrypts and then imports password protected private key. || Y
+|-
+| <code>bip38encrypt</code> || &lt;hemisaddress&gt; &lt;passphrase&gt; || Encrypts a private key corresponding to 'hemisaddress'. || Y
+|-
+| <code>delegatestake</code> || &lt;staking_addr&gt; &lt;amount&gt; [ &lt;owner_addr&gt; &lt;ext_owner&gt; &lt;include_delegated&gt; &lt;from_shield force&gt; ] || delegatestake "staking_addr" amount ( "owner_addr" ext_owner include_delegated from_shield force ) Delegate an amount to a given address for cold staking. The amount is a real and is rounded to the nearest 0.00000001. Requires wallet passphrase to be set with walletpassphrase call. || Y
+|-
+| <code>delegatoradd</code> || &lt;address&gt; [ &lt;label&gt; ] || Add the provided address <address> into the allowed delegators AddressBook.
+This enables the staking of coins delegated to this wallet, owned by <addr> || N
+|-
+| <code>delegatorremove</code> || &lt;address&gt; || Updates the provided address <address> from the allowed delegators keystore to a "delegable" status.
+This disables the staking of coins delegated to this wallet, owned by <addr> || N
+|-
+| <code>dumpprivkey</code> || &lt;hemisaddress&gt; || Reveals the private key corresponding to 'hemisaddress'. || Y
+|-
+| <code>dumpwallet</code> || &lt;filename&gt; || Dumps all wallet keys in a human-readable format. || Y
+|-
+| <code>encryptwallet</code> || &lt;passphrase&gt; || Encrypts the wallet with &lt;passphrase&gt;. || N
+|-
+| <code>exportsaplingkey</code> || &lt;shield_addr&gt; || Reveals the key corresponding to the 'shield_addr'. Then the importsaplingkey can be used with this output. Requires wallet passphrase to be set with walletpassphrase call || Y
+|-
+| <code>exportsaplingviewingkey</code> || &lt;shield_addr&gt; || Reveals the viewing key corresponding to 'shield_addr'.
+Then the importsaplingviewingkey can be used with this output. Requires wallet passphrase to be set with walletpassphrase call. || Y
+|-
+| <code>exportsaplingviewingkey</code> || &lt;shield_addr&gt; || Reveals the viewing key corresponding to 'shield_addr'. Then the importsaplingviewingkey can be used with this output. Requires wallet passphrase to be set with walletpassphrase call. || Y
+|-
+| <code>fundrawtransaction</code> || &lt;hexstring&gt; [options] || Add inputs to a transaction until it has enough in value to meet its out value. This will not modify existing inputs, and will add one change output to the outputs. || N
+|-
+| <code>getaddressesbylabel</code> || &lt;label&gt; || ?????????????????????? || ?
+|-
+| <code>getaddressinfo</code> || &lt;address&gt; || ?????????????????????? || ?
+|-
+| <code>getautocombinethreshold</code> || &nbsp; || ?????????????????????? || ?
+|-
+| <code>getbalance</code> || [label] [minconf=1] [includeWatchonly=false] || If [label] is not specified, returns the server's total available balance.<br/>If [label] is specified, returns the balance in the label. || N
+|-
+| <code>getcoldstakingbalance</code> || &nbsp; || ?????????????????????? || ?
+|-
+| <code>getdelegatedbalance</code> || &nbsp; || ?????????????????????? || ?
+|-
+| <code>getnewaddress</code> || [label] || Returns a new Hemis address for receiving payments.  If [label] is specified payments received with the address will be credited to [label]. || Y
+|-
+| <code>getnewshieldaddress</code> || [label] || ????????????????????? || Y
+|-
+| <code>getnewstakingaddress</code> || [label] || ????????????????????? || Y
+|-
+| <code>getrawchangeaddress</code> || &nbsp; || Returns a new Hemis address for receiving change.  This is for use with raw transactions, NOT normal use. || N
+|-
 
 
 ==Error Codes==
