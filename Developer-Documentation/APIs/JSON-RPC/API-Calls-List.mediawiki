@@ -201,10 +201,7 @@ otherwise connected information will also be available. || N
 |-
 | <code>estimatefee</code> || &lt;nblocks&gt; || Estimates the approximate fee per kilobyte needed for a transaction to begin confirmation within nblocks blocks. || N
 |-
-| <code>estimatesmartfee</code> || &lt;nblocks&gt; || DEPRECATED. WARNING: This interface is unstable and may disappear or change!
-
-Estimates the approximate fee per kilobyte needed for a transaction to begin
-confirmation within nblocks blocks if possible and return the number of blocks
+| <code>estimatesmartfee</code> || &lt;nblocks&gt; || DEPRECATED. WARNING: This interface is unstable and may disappear or change! Estimates the approximate fee per kilobyte needed for a transaction to begin confirmation within nblocks blocks if possible and return the number of blocks
 for which the estimate is valid. || N
 |-
 | <code>validateaddress</code> || &lt;hemisaddress&gt; || Return information about the given Hemis address. || N
@@ -222,8 +219,7 @@ It has no effect on transactions which are already abandoned. || Y/N
 | <code>abortrescan</code> || &nbsp; || ??????????? || Y/N
 |-
 | <code>addmultisigaddress</code> || &lt;nrequired&gt; &lt;'["key",...]'&gt; [label] || Add a nrequired-to-sign multisignature address to the wallet.
-Each key is a Hemis address or hex-encoded public key.
-If 'label' is specified, assign address to that label. || Y/N
+Each key is a Hemis address or hex-encoded public key. If 'label' is specified, assign address to that label. || Y/N
 |-
 | <code>backupwallet</code> || &lt;destination&gt; || Safely copies wallet.dat to destination, which can be a directory or a path with filename. || N
 |-
@@ -231,10 +227,7 @@ If 'label' is specified, assign address to that label. || Y/N
 |-
 | <code>bip38encrypt</code> || &lt;hemisaddress&gt; &lt;passphrase&gt; || Encrypts a private key corresponding to 'hemisaddress'. || Y
 |-
-| <code>delegatestake</code> || &lt;staking_addr&gt; &lt;amount&gt; [ &lt;owner_addr&gt; &lt;ext_owner&gt; &lt;include_delegated&gt; &lt;from_shield force&gt; ] || delegatestake "staking_addr" amount ( "owner_addr" ext_owner include_delegated from_shield force )
-
-Delegate an amount to a given address for cold staking. The amount is a real and is rounded to the nearest 0.00000001. Requires wallet passphrase to be set with walletpassphrase call.
- || Y
+| <code>delegatestake</code> || &lt;staking_addr&gt; &lt;amount&gt; [ &lt;owner_addr&gt; &lt;ext_owner&gt; &lt;include_delegated&gt; &lt;from_shield force&gt; ] || delegatestake "staking_addr" amount ( "owner_addr" ext_owner include_delegated from_shield force ) Delegate an amount to a given address for cold staking. The amount is a real and is rounded to the nearest 0.00000001. Requires wallet passphrase to be set with walletpassphrase call. || Y
 |-
 | <code>delegatoradd</code> || &lt;address&gt; [ &lt;label&gt; ] || Add the provided address <address> into the allowed delegators AddressBook.
 This enables the staking of coins delegated to this wallet, owned by <addr> || N
@@ -248,17 +241,13 @@ This disables the staking of coins delegated to this wallet, owned by <addr> || 
 |-
 | <code>encryptwallet</code> || &lt;passphrase&gt; || Encrypts the wallet with &lt;passphrase&gt;. || N
 |-
-| <code>exportsaplingkey</code> || &lt;shield_addr&gt; || 
-Reveals the key corresponding to the 'shield_addr'.
-Then the importsaplingkey can be used with this output. Requires wallet passphrase to be set with walletpassphrase call || Y
+| <code>exportsaplingkey</code> || &lt;shield_addr&gt; || Reveals the key corresponding to the 'shield_addr'. Then the importsaplingkey can be used with this output. Requires wallet passphrase to be set with walletpassphrase call || Y
 |-
 | <code>exportsaplingviewingkey</code> || &lt;shield_addr&gt; || Reveals the viewing key corresponding to 'shield_addr'.
 Then the importsaplingviewingkey can be used with this output. Requires wallet passphrase to be set with walletpassphrase call. || Y
 |-
 | <code>fundrawtransaction</code> || &lt;hexstring&gt; [options] || Add inputs to a transaction until it has enough in value to meet its out value.
-This will not modify existing inputs, and will add one change output to the outputs.
-Note that inputs which were signed may need to be resigned after completion since in/outputs have been added.
-The inputs added will not be signed, use signrawtransaction for that.
+This will not modify existing inputs, and will add one change output to the outputs. Note that inputs which were signed may need to be resigned after completion since in/outputs have been added. The inputs added will not be signed, use signrawtransaction for that.
 Note that all existing inputs must have their previous output transaction be in the wallet.
 Note that all inputs selected must be of standard form and P2SH scripts must be in the wallet using importaddress or addmultisigaddress (to calculate fees). You can see whether this is the case by checking the "solvable" field in the listunspent output.
 Only pay-to-pubkey, multisig, and P2SH versions thereof are currently supported for watch-only || N
