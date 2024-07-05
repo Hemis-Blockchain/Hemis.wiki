@@ -160,9 +160,7 @@ Required arguments are denoted inside &lt; and &gt; Optional arguments are insid
 | <code>disconnectnode</code> || &lt;node&gt; || '''version 1.1.1''' Immediately disconnects from the specified node. || N
 |-
 | <code>getaddednodeinfo</code> || &lt;dns&gt; [node] || Returns information about the given added node, or all added nodes.
-(note that onetry addnodes are not listed here)
-If dns is false, only a list of added nodes will be provided,
-otherwise connected information will also be available. || N
+(note that onetry addnodes are not listed here) If dns is false, only a list of added nodes will be provided, otherwise connected information will also be available. || N
 |-
 | <code>getconnectioncount</code> || &nbsp; || Returns the number of connections to other nodes. || N
 |-
@@ -243,9 +241,7 @@ Then the importsaplingviewingkey can be used with this output. Requires wallet p
 |-
 | <code>exportsaplingviewingkey</code> || &lt;shield_addr&gt; || Reveals the viewing key corresponding to 'shield_addr'. Then the importsaplingviewingkey can be used with this output. Requires wallet passphrase to be set with walletpassphrase call. || Y
 |-
-| <code>fundrawtransaction</code> || &lt;hexstring&gt; [options] || Add inputs to a transaction until it has enough in value to meet its out value.
-This will not modify existing inputs, and will add one change output to the outputs. Note that inputs which were signed may need to be resigned after completion since in/outputs have been added. The inputs added will not be signed, use signrawtransaction for that.
-Note that all existing inputs must have their previous output transaction be in the wallet. Note that all inputs selected must be of standard form and P2SH scripts must be in the wallet using importaddress or addmultisigaddress (to calculate fees). You can see whether this is the case by checking the "solvable" field in the listunspent output. Only pay-to-pubkey, multisig, and P2SH versions thereof are currently supported for watch-only || N
+| <code>fundrawtransaction</code> || &lt;hexstring&gt; [options] || Add inputs to a transaction until it has enough in value to meet its out value. This will not modify existing inputs, and will add one change output to the outputs. || N
 |-
 | <code>getaddressesbylabel</code> || &lt;label&gt; || ?????????????????????? || ?
 |-
