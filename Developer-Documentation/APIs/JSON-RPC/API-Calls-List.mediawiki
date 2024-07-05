@@ -48,7 +48,7 @@ Required arguments are denoted inside &lt; and &gt; Optional arguments are insid
 |-
 | <code>gettxoutsetinfo</code> || &nbsp; || Returns statistics about the unspent transaction output set. || N
 |-
-| <code>scantxoutset</code> || &lt;action&gt; [ &lt;scanobjects&gt; ] || ???????? || N
+| <code>scantxoutset</code> || &lt;action&gt; [ &lt;scanobjects&gt; ] || Scans the unspent transaction output set for entries that match certain output descriptors. || N
 |-
 | <code>verifychain</code> || [numblocks=288] || Verifies blockchain database. || N
 |-
@@ -78,25 +78,25 @@ Required arguments are denoted inside &lt; and &gt; Optional arguments are insid
 |-
 | <code>getinfo</code> || &nbsp; || Returns an object containing various state info. || N
 |-
-| <code>getmemoryinfo</code> || &nbsp; || ????????? || N
+| <code>getmemoryinfo</code> || &nbsp; || Returns an object containing information about memory usage. || N
 |-
 | <code>help</code> || [command] || List all commands, or get help for a specified command. || N
 |-
-| <code>spork</code> || [name] &lt;value&gt; || ??????????? || ?
+| <code>spork</code> || [name] &lt;value&gt; || Return spork values or their active state || ?
 |-
 | <code>stop</code> || &nbsp; || Stop Hemis server. || N
 |-
 !colspan="4" | Evo
 |-
-| <code>generateblskeypair</code> || &nbsp; || ?????????? || ?
+| <code>generateblskeypair</code> || &nbsp; || ?????????? || N
 |-
-| <code>getminedcommitment</code> || &lt;llmq_type&gt; &lt;quorum_hash&gt; || ?????????? || ?
+| <code>getminedcommitment</code> || &lt;llmq_type&gt; &lt;quorum_hash&gt; || Return information about the commitment for given quorum. || N
 |-
-| <code>getquoruminfo</code> || &lt;llmq_type&gt; &lt;quorum_hash&gt; || ?????????? || ?
+| <code>getquoruminfo</code> || &lt;llmq_type&gt; &lt;quorum_hash&gt; || ?????????? || N
 |-
-| <code>getquorummembers</code> || &lt;llmq_type&gt; &lt;quorum_hash&gt; || ?????????? || ?
+| <code>getquorummembers</code> || &lt;llmq_type&gt; &lt;quorum_hash&gt; || Return the list of proTx hashes for given quorum. || N
 |-
-| <code>listquorums</code> || &nbsp; || ?????????? || ?
+| <code>listquorums</code> || &nbsp; || ?????????? || N
 |-
 | <code>protx_list</code> || [detailed wallet_only valid_only height] || ?????????? || ?
 |-
@@ -120,11 +120,11 @@ Required arguments are denoted inside &lt; and &gt; Optional arguments are insid
 |-
 !colspan="4" | Gamemaster
 |-
-| <code>creategamemasterbroadcast</code> || &lt;command&gt; ( &lt;alias&gt; ) || ????? || N
+| <code>creategamemasterbroadcast</code> || &lt;command&gt; ( &lt;alias&gt; ) || Creates a gamemaster broadcast message for one or all gamemasters configured in gamemaster.conf. Requires wallet passphrase to be set with walletpassphrase call. || N
 |-
 | <code>creategamemasterkey</code> || &nbsp; || Create a new gamemaster private key. || N
 |-
-| <code>decodegamemasterbroadcast</code> || &lt;hexstring&gt; || ????? || N
+| <code>decodegamemasterbroadcast</code> || &lt;hexstring&gt; || Command to decode gamemaster broadcast messages || N
 |-
 | <code>gamemastercurrent</code> || &nbsp; || ????????????????????? || N
 |-
@@ -138,13 +138,13 @@ Required arguments are denoted inside &lt; and &gt; Optional arguments are insid
 |-
 | <code>getgamemasterwinners</code> || [blocks=10] [filter] || Print the gamemaster winners for the last ''n'' blocks || N
 |-
-| <code>initgamemaster</code> || &lt;privkey&gt; [ &lt;address&gt; ] || ???? || N
+| <code>initgamemaster</code> || &lt;privkey&gt; [ &lt;address&gt; ] || Initialize gamemaster on demand if it's not already initialized. || N
 |-
 | <code>listgamemasterconf</code> || [filter] || Print gamemaster.conf in JSON format. || N
 |-
 | <code>listgamemasters</code> || [filter] || Get a ranked list of gamemasters. Optional filter by txhash, status, or payment address. || N
 |-
-| <code>relaygamemasterbroadcast</code> || &lt;hexstring&gt; || ??????????????? || N
+| <code>relaygamemasterbroadcast</code> || &lt;hexstring&gt; || Command to relay gamemaster broadcast messages || N
 |-
 | <code>startgamemaster</code> || &lt;local&#124;all&#124;many&#124;missing&#124;disabled&#124;alias&gt; &lt;lockwallet&gt; [alias] || Attempts to start one or more gamemaster(s). || Y/N
 |-
@@ -179,7 +179,7 @@ otherwise connected information will also be available. || N
 |-
 | <code>setban</code> || &lt;ip(/netmask)&gt; &lt;add&#124;remove&gt; [bantime] [absolute] || '''version 1.1.1''' Attempts add or remove a IP/Subnet from the banned list. || N
 |-
-| <code>setnetworkactive</code> || &lt;true|false&gt; || ???????? || N
+| <code>setnetworkactive</code> || &lt;true|false&gt; || Disable/enable all p2p network activity. || N
 |-
 !colspan="4" | Raw Transactions
 |-
@@ -201,7 +201,11 @@ otherwise connected information will also be available. || N
 |-
 | <code>estimatefee</code> || &lt;nblocks&gt; || Estimates the approximate fee per kilobyte needed for a transaction to begin confirmation within nblocks blocks. || N
 |-
-| <code>estimatesmartfee</code> || &lt;nblocks&gt; || ?????????????????????. || N
+| <code>estimatesmartfee</code> || &lt;nblocks&gt; || DEPRECATED. WARNING: This interface is unstable and may disappear or change!
+
+Estimates the approximate fee per kilobyte needed for a transaction to begin
+confirmation within nblocks blocks if possible and return the number of blocks
+for which the estimate is valid. || N
 |-
 | <code>validateaddress</code> || &lt;hemisaddress&gt; || Return information about the given Hemis address. || N
 |-
@@ -209,7 +213,11 @@ otherwise connected information will also be available. || N
 |-
 !colspan="4" | Wallet
 |-
-| <code>abandontransaction</code> || &lt;txid&gt; || ??????????? || Y/N
+| <code>abandontransaction</code> || &lt;txid&gt; || Mark in-wallet transaction "txid" as abandoned
+This will mark this transaction and all its in-wallet descendants as abandoned which will allow
+for their inputs to be respent.  It can be used to replace "stuck" or evicted transactions.
+It only works on transactions which are not included in a block and are not currently in the mempool.
+It has no effect on transactions which are already abandoned. || Y/N
 |-
 | <code>abortrescan</code> || &nbsp; || ??????????? || Y/N
 |-
@@ -223,11 +231,16 @@ If 'label' is specified, assign address to that label. || Y/N
 |-
 | <code>bip38encrypt</code> || &lt;hemisaddress&gt; &lt;passphrase&gt; || Encrypts a private key corresponding to 'hemisaddress'. || Y
 |-
-| <code>delegatestake</code> || &lt;staking_addr&gt; &lt;amount&gt; [ &lt;owner_addr&gt; &lt;ext_owner&gt; &lt;include_delegated&gt; &lt;from_shield force&gt; ] || ????????????????????????????? || ?
+| <code>delegatestake</code> || &lt;staking_addr&gt; &lt;amount&gt; [ &lt;owner_addr&gt; &lt;ext_owner&gt; &lt;include_delegated&gt; &lt;from_shield force&gt; ] || delegatestake "staking_addr" amount ( "owner_addr" ext_owner include_delegated from_shield force )
+
+Delegate an amount to a given address for cold staking. The amount is a real and is rounded to the nearest 0.00000001. Requires wallet passphrase to be set with walletpassphrase call.
+ || Y
 |-
-| <code>delegatoradd</code> || &lt;address&gt; [ &lt;label&gt; ] || ????????????????????? || ?
+| <code>delegatoradd</code> || &lt;address&gt; [ &lt;label&gt; ] || Add the provided address <address> into the allowed delegators AddressBook.
+This enables the staking of coins delegated to this wallet, owned by <addr> || N
 |-
-| <code>delegatorremove</code> || &lt;address&gt; || ??????????????????????? || ?
+| <code>delegatorremove</code> || &lt;address&gt; || Updates the provided address <address> from the allowed delegators keystore to a "delegable" status.
+This disables the staking of coins delegated to this wallet, owned by <addr> || N
 |-
 | <code>dumpprivkey</code> || &lt;hemisaddress&gt; || Reveals the private key corresponding to 'hemisaddress'. || Y
 |-
@@ -235,13 +248,23 @@ If 'label' is specified, assign address to that label. || Y/N
 |-
 | <code>encryptwallet</code> || &lt;passphrase&gt; || Encrypts the wallet with &lt;passphrase&gt;. || N
 |-
-| <code>exportsaplingkey</code> || &lt;shield_addr&gt; || ???????? || ?
+| <code>exportsaplingkey</code> || &lt;shield_addr&gt; || 
+Reveals the key corresponding to the 'shield_addr'.
+Then the importsaplingkey can be used with this output. Requires wallet passphrase to be set with walletpassphrase call || Y
 |-
-| <code>exportsaplingviewingkey</code> || &lt;shield_addr&gt; || ???????? || ?
+| <code>exportsaplingviewingkey</code> || &lt;shield_addr&gt; || Reveals the viewing key corresponding to 'shield_addr'.
+Then the importsaplingviewingkey can be used with this output. Requires wallet passphrase to be set with walletpassphrase call. || Y
 |-
-| <code>fundrawtransaction</code> || &lt;hexstring&gt; [options] || ???????? || ?
+| <code>fundrawtransaction</code> || &lt;hexstring&gt; [options] || Add inputs to a transaction until it has enough in value to meet its out value.
+This will not modify existing inputs, and will add one change output to the outputs.
+Note that inputs which were signed may need to be resigned after completion since in/outputs have been added.
+The inputs added will not be signed, use signrawtransaction for that.
+Note that all existing inputs must have their previous output transaction be in the wallet.
+Note that all inputs selected must be of standard form and P2SH scripts must be in the wallet using importaddress or addmultisigaddress (to calculate fees). You can see whether this is the case by checking the "solvable" field in the listunspent output.
+Only pay-to-pubkey, multisig, and P2SH versions thereof are currently supported for watch-only || N
 |-
-| <code>exportsaplingviewingkey</code> || &lt;shield_addr&gt; || ???????? || ?
+| <code>exportsaplingviewingkey</code> || &lt;shield_addr&gt; || Reveals the viewing key corresponding to 'shield_addr'.
+Then the importsaplingviewingkey can be used with this output. Requires wallet passphrase to be set with walletpassphrase call. || Y
 |-
 | <code>getaddressesbylabel</code> || &lt;label&gt; || ?????????????????????? || ?
 |-
