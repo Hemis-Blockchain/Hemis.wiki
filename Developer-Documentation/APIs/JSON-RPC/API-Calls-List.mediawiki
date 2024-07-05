@@ -85,3 +85,48 @@ Required arguments are denoted inside &lt; and &gt; Optional arguments are insid
 |-
 | <code>stop</code> || &nbsp; || Stop Hemis server. || N
 |-
+!colspan="4" | Evo
+|-
+| <code>generateblskeypair</code> || &nbsp; || ?????????? || N
+|-
+| <code>getminedcommitment</code> || &lt;llmq_type&gt; &lt;quorum_hash&gt; || Return information about the commitment for given quorum. || N
+|-
+| <code>getquoruminfo</code> || &lt;llmq_type&gt; &lt;quorum_hash&gt; || ?????????? || N
+|-
+| <code>getquorummembers</code> || &lt;llmq_type&gt; &lt;quorum_hash&gt; || Return the list of proTx hashes for given quorum. || N
+|-
+| <code>listquorums</code> || &nbsp; || ?????????? || N
+|-
+| <code>protx_list</code> || [detailed wallet_only valid_only height] || ?????????? || ?
+|-
+| <code>protx_register</code> || &lt;collateralHash&gt; &lt;collateralIndex&gt; &lt;ipAndPort&gt; &lt;ownerAddress&gt; &lt;operatorPubKey&gt; &lt;votingAddress&gt; &lt;payoutAddress&gt; [ operatorReward &lt;operatorPayoutAddress&gt; ] || ?????????? || ?
+|-
+| <code>protx_register_fund</code> || &lt;collateralAddress&gt; &lt;ipAndPort&gt; &lt;ownerAddress&gt; &lt;operatorPubKey&gt; &lt;votingAddress&gt; &lt;payoutAddress&gt; [ operatorReward &lt;operatorPayoutAddress&gt; ] || ?????????? || ?
+|-
+| <code>protx_register_prepare</code> || &lt;collateralHash&gt; &lt;collateralIndex&gt; &lt;ipAndPort&gt; &lt;ownerAddress&gt; &lt;operatorPubKey&gt; &lt;votingAddress&gt; &lt;payoutAddress&gt; [ operatorReward &lt;operatorPayoutAddress&gt; ] || ?????????? || ?
+|-
+| <code>protx_register_submit</code> || &lt;tx&gt; &lt;sig&gt; || ?????????? || ?
+|-
+| <code>protx_update_revoke</code> || &lt;proTxHash&gt; [ &lt;operatorKey&gt; reason ]  || ?????????? || ?
+|-
+| <code>protx update_registrar</code> || &lt;ProTxHash&gt; &lt;operatorPubKey&gt; &lt;votingAddress&gt; &lt;payoutAddress&gt; [ &lt;ownerKey&gt; ] || ?????????? || ?
+|-
+| <code>protx_update_service</code> || &lt;proTxHash&gt; &lt;ipAndPort&gt; [ &lt;operatorPayoutAddress&gt; &lt;operatorKey&gt; ] || ?????????? || ?
+|-
+| <code>quorumdkgsimerror</code> || &lt;error_type&gt; &lt;rate&gt; || This enables simulation of errors and malicious behaviour in the DKG. || ?
+|-
+| <code>quorumdkgstatus</code> || &nbsp; || ?????????? || ?
+|-
+
+
+==Error Codes==
+
+See [https://github.com/bitcoin/bitcoin/blob/62f2d769e45043c1f262ed45babb70fe237ad2bb/src/rpc/protocol.h#L30 rpcprotocol.h] for the list of error codes and their meanings.
+
+==See Also==
+
+* [[API reference JSON-RPC]]
+* [http://code.gogulski.com/bitcoin-php/class_bitcoin_client.html PHP BitcoinClient Class Reference]
+
+==References==
+<references />
