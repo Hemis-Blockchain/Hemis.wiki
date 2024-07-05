@@ -177,6 +177,34 @@ Required arguments are denoted inside &lt; and &gt; Optional arguments are insid
 |-
 | <code>setnetworkactive</code> || &lt;true|false&gt; || Disable/enable all p2p network activity. || N
 |-
+!colspan="4" | Raw Transactions
+|-
+| <code>createrawtransaction</code> || [{"txid":txid,"vout":n},...] {address:amount,...} || Creates a [[Raw Transactions|raw transaction]] spending given inputs. || N
+|-
+| <code>decoderawtransaction</code> || &lt;hex string&gt; || Produces a human-readable JSON object for a [[Raw Transactions|raw transaction]]. || N
+|-
+| <code>decodescript</code> || &lt;hex&gt; || Decode a hex-encoded script. || N
+|-
+| <code>getrawtransaction</code> || &lt;txid&gt; [verbose=0] || Returns [[Raw Transactions|raw transaction]] representation for given transaction id. || N
+|-
+| <code>sendrawtransaction</code> || &lt;hexstring&gt; [allowhighfees=false] [swiftx=false] || Submits raw transaction (serialized, hex-encoded) to local node and network. || N
+|-
+| <code>signrawtransaction</code> || &lt;hexstring&rt; [{"txid":txid,"vout":n,"scriptPubKey":hex},...] [&lt;privatekey1&gt;,...] [sighashtype=ALL] || Adds signatures to a [[Raw Transactions|raw transaction]] and returns the resulting raw transaction. || Y/N
+|-
+!colspan="4" | Utility
+|-
+| <code>createmultisig</code> || &lt;nrequired&gt; &lt;'["key",...]'&gt; || Creates a multi-signature address with n signature of m keys required. || N
+|-
+| <code>estimatefee</code> || &lt;nblocks&gt; || Estimates the approximate fee per kilobyte needed for a transaction to begin confirmation within nblocks blocks. || N
+|-
+| <code>estimatesmartfee</code> || &lt;nblocks&gt; || DEPRECATED. WARNING: This interface is unstable and may disappear or change! Estimates the approximate fee per kilobyte needed for a transaction to begin confirmation within nblocks blocks if possible and return the number of blocks
+for which the estimate is valid. || N
+|-
+| <code>validateaddress</code> || &lt;hemisaddress&gt; || Return information about the given Hemis address. || N
+|-
+| <code>verifymessage</code> || &lt;hemisaddress&gt; &lt;signature&gt; &lt;message&gt; || Verify a signed message. || N
+|-
+
 
 ==Error Codes==
 
