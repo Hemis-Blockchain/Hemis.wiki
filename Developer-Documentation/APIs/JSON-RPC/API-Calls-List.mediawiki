@@ -262,6 +262,44 @@ Then the importsaplingviewingkey can be used with this output. Requires wallet p
 |-
 | <code>getrawchangeaddress</code> || &nbsp; || Returns a new Hemis address for receiving change.  This is for use with raw transactions, NOT normal use. || N
 |-
+| <code>getreceivedbyaddress</code> || &lt;hemisaddress&gt; [minconf=1] || Returns the amount received by &lt;hemisaddress&gt; in transactions with at least [minconf] confirmations. It correctly handles the case where someone has sent to the address in multiple transactions. Keep in mind that addresses are only ever used for receiving transactions. Works only for addresses in the local wallet, external addresses will always show 0. || N
+|-
+| <code>getreceivedbylabel</code> || &lt;label&gt; [minconf=1] || Returns the total amount received by addresses with [label] in transactions with at least [minconf] confirmations. If [label] not provided return will include all transactions to all labels. || N
+|-
+| <code>getsaplingnotescount</code> || [minconf=1] || ????????????? || N
+|-
+| <code>getshieldbalance</code> || &lt;hemisaddress&gt; [minconf=1 include_watchonly] || ????????????????? || N
+|-
+| <code>getstakesplitthreshold</code> || &nbsp || Returns the threshold for stake splitting. || N
+|-
+| <code>getstakingstatus</code> || &nbsp || Returns an object containing various staking information. || N
+|-
+| <code>gettransaction</code> || &lt;txid&gt; [includeWatchonly] || Get detailed information about in-wallet transaction &lt;txid&gt;. || N
+|-
+| <code>getunconfirmedbalance</code> || &nbsp; || Returns the server's total unconfirmed balance. || N
+|-
+| <code>getwalletinfo</code> || &nbsp; || Returns an object containing various wallet state info. || N
+|-
+| <code>importaddress</code> || &lt;address&gt; [label] [rescan=true] || Adds an address or script (in hex) that can be watched as if it were in your wallet but cannot be used to spend. || Y
+|-
+| <code>importmulti/code> || &lt;requests&gt; [options] || ??????? || Y
+|-
+| <code>importprivkey</code> || &lt;hemisPrivkey&gt; [label] [rescan=true] [is_staking_address=true] || Adds a private key (as returned by dumpprivkey) to your wallet. || Y
+|-
+| <code>importpubkey</code> || &lt;hemisPubkey&gt; [label] [rescan=true] || Adds a public key to your wallet. || ?
+|-
+| <code>importwallet</code> || &lt;filename&gt; || Imports keys from a wallet dump file (see dumpwallet). || Y
+|-
+| <code>keypoolrefill</code> || &lt;newsize&gt; || Fills the keypool. || Y
+|-
+| <code>listaddressgroupings</code> || &nbsp; || Returns all addresses in the wallet and info used for coincontrol. || N
+|-
+| <code>listcoldutxos</code> || [not_whitelisted || ???????? || N
+|-
+| <code>listdelegators</code> || [blacklist] || ???????????? || N
+|-
+| <code>listlabels</code> || [ &lt;purpose&gt; || ? || ?
+|-
 
 
 ==Error Codes==
