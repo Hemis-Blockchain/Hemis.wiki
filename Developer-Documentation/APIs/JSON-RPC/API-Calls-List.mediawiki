@@ -101,17 +101,19 @@ Required arguments are denoted inside &lt; and &gt; Optional arguments are insid
 |-
 | <code>protx_register</code> || &lt;collateralHash&gt; &lt;collateralIndex&gt; &lt;ipAndPort&gt; &lt;ownerAddress&gt; &lt;operatorPubKey&gt; &lt;votingAddress&gt; &lt;payoutAddress&gt; [ operatorReward &lt;operatorPayoutAddress&gt; ] || ?????????? || ?
 |-
-| <code>protx_register_fund</code> || &lt;collateralAddress&gt; &lt;ipAndPort&gt; &lt;ownerAddress&gt; &lt;operatorPubKey&gt; &lt;votingAddress&gt; &lt;payoutAddress&gt; [ operatorReward &lt;operatorPayoutAddress&gt; ] || ?????????? || ?
+| <code>protx_register_fund</code> || &lt;collateralAddress&gt; &lt;ipAndPort&gt; &lt;ownerAddress&gt; &lt;operatorPubKey&gt; &lt;votingAddress&gt; &lt;payoutAddress&gt; [ operatorReward &lt;operatorPayoutAddress&gt; ] || Creates, funds and sends a ProTx to the network. The resulting transaction will move collateral amount HMS to the address specified by collateralAddress and will then function as gamemaster collateral. Requires wallet passphrase to be set with walletpassphrase call. || Y
 |-
-| <code>protx_register_prepare</code> || &lt;collateralHash&gt; &lt;collateralIndex&gt; &lt;ipAndPort&gt; &lt;ownerAddress&gt; &lt;operatorPubKey&gt; &lt;votingAddress&gt; &lt;payoutAddress&gt; [ operatorReward &lt;operatorPayoutAddress&gt; ] || ?????????? || ?
+| <code>protx_register_prepare</code> || &lt;collateralHash&gt; &lt;collateralIndex&gt; &lt;ipAndPort&gt; &lt;ownerAddress&gt; &lt;operatorPubKey&gt; &lt;votingAddress&gt; &lt;payoutAddress&gt; [ operatorReward &lt;operatorPayoutAddress&gt; ] || Creates an unsigned ProTx and returns it. The ProTx must be signed externally with the collateral key and then passed to "protx_register_submit". The collateral is specified through "collateralHash" and "collateralIndex" and must be an unspent transaction output. Requires wallet passphrase to be set with walletpassphrase call. || Y
 |-
-| <code>protx_register_submit</code> || &lt;tx&gt; &lt;sig&gt; || ?????????? || ?
+| <code>protx_register_submit</code> || &lt;tx&gt; &lt;sig&gt; || Submits the specified ProTx to the network. This command will also sign the inputs of the transaction which were previously added by "protx_register_prepare" to cover transaction fees. Requires wallet passphrase to be set with walletpassphrase call. || Y
 |-
 | <code>protx_update_revoke</code> || &lt;proTxHash&gt; [ &lt;operatorKey&gt; reason ]  || ?????????? || ?
 |-
-| <code>protx update_registrar</code> || &lt;ProTxHash&gt; &lt;operatorPubKey&gt; &lt;votingAddress&gt; &lt;payoutAddress&gt; [ &lt;ownerKey&gt; ] || ?????????? || ?
+| <code>protx_update_registrar</code> || &lt;ProTxHash&gt; &lt;operatorPubKey&gt; &lt;votingAddress&gt; &lt;payoutAddress&gt; [ &lt;ownerKey&gt; ] || Creates and sends a ProUpRegTx to the network. This will update the operator key, voting key and payout address of the gamemaster specified by "proTxHash". The owner key of this gamemaster must be known to your wallet.Requires wallet passphrase to be set with walletpassphrase call. || Y
 |-
-| <code>protx_update_service</code> || &lt;proTxHash&gt; &lt;ipAndPort&gt; [ &lt;operatorPayoutAddress&gt; &lt;operatorKey&gt; ] || ?????????? || ?
+| <code>protx_update_service</code> || &lt;proTxHash&gt; &lt;ipAndPort&gt; [ &lt;operatorPayoutAddress&gt; &lt;operatorKey&gt; ] || Creates and sends a ProUpServTx to the network. This will update the IP address of a gamemaster, and/or the operator payout address.
+If the IP is changed for a gamemaster that got PoSe-banned, the ProUpServTx will also revive this gamemaster. Requires wallet passphrase to be set with walletpassphrase call.
+ || Y
 |-
 | <code>quorumdkgsimerror</code> || &lt;error_type&gt; &lt;rate&gt; || This enables simulation of errors and malicious behaviour in the DKG. || ?
 |-
