@@ -244,23 +244,23 @@ Then the importsaplingviewingkey can be used with this output. Requires wallet p
 |-
 | <code>fundrawtransaction</code> || &lt;hexstring&gt; [options] || Add inputs to a transaction until it has enough in value to meet its out value. This will not modify existing inputs, and will add one change output to the outputs. || N
 |-
-| <code>getaddressesbylabel</code> || &lt;label&gt; || ?????????????????????? || ?
+| <code>getaddressesbylabel</code> || &lt;label&gt; || Returns the list of addresses assigned the specified label. || N
 |-
-| <code>getaddressinfo</code> || &lt;address&gt; || ?????????????????????? || ?
+| <code>getaddressinfo</code> || &lt;address&gt; || Return information about the given HMS address. Some of the information will only be present if the address is in the active wallet. || N
 |-
 | <code>getautocombinethreshold</code> || &nbsp; || ?????????????????????? || ?
 |-
 | <code>getbalance</code> || [label] [minconf=1] [includeWatchonly=false] || If [label] is not specified, returns the server's total available balance.<br/>If [label] is specified, returns the balance in the label. || N
 |-
-| <code>getcoldstakingbalance</code> || &nbsp; || ?????????????????????? || ?
+| <code>getcoldstakingbalance</code> || &nbsp; || Returns the balance currently delegated to you as a delegate. || N
 |-
-| <code>getdelegatedbalance</code> || &nbsp; || ?????????????????????? || ?
+| <code>getdelegatedbalance</code> || &nbsp; || Returns the balance currently delegated to a delegate through cold staking. || N
 |-
 | <code>getnewaddress</code> || [label] || Returns a new Hemis address for receiving payments.  If [label] is specified payments received with the address will be credited to [label]. || Y
 |-
 | <code>getnewshieldaddress</code> || [label] || ????????????????????? || Y
 |-
-| <code>getnewstakingaddress</code> || [label] || ????????????????????? || Y
+| <code>getnewstakingaddress</code> || [label] || generates a new staking address || N
 |-
 | <code>getrawchangeaddress</code> || &nbsp; || Returns a new Hemis address for receiving change.  This is for use with raw transactions, NOT normal use. || N
 |-
@@ -284,7 +284,7 @@ Then the importsaplingviewingkey can be used with this output. Requires wallet p
 |-
 | <code>importaddress</code> || &lt;address&gt; [label] [rescan=true] || Adds an address or script (in hex) that can be watched as if it were in your wallet but cannot be used to spend. || Y
 |-
-| <code>importmulti</code> || &lt;requests&gt; [options] || ??????? || Y
+| <code>importmulti</code> || &lt;requests&gt; [options] || Import addresses/scripts (with private or public keys, redeem script (P2SH)), rescanning all addresses in one-shot-only (rescan can be disabled via options). Requires a new wallet backup. Requires wallet passphrase to be set with walletpassphrase call. || Y
 |-
 | <code>importprivkey</code> || &lt;hemisPrivkey&gt; [label] [rescan=true] [is_staking_address=true] || Adds a private key (as returned by dumpprivkey) to your wallet. || Y
 |-
@@ -296,11 +296,11 @@ Then the importsaplingviewingkey can be used with this output. Requires wallet p
 |-
 | <code>listaddressgroupings</code> || &nbsp; || Returns all addresses in the wallet and info used for coincontrol. || N
 |-
-| <code>listcoldutxos</code> || [not_whitelisted || ???????? || N
+| <code>listcoldutxos</code> || [not_whitelisted || Lists all UTXOs currently delegated to a delegate through cold staking. || N
 |-
 | <code>listdelegators</code> || [blacklist] || ???????????? || N
 |-
-| <code>listlabels</code> || [ &lt;purpose&gt; || ? || ?
+| <code>listlabels</code> || [ &lt;purpose&gt; || Returns the list of all labels, or labels that are assigned to addresses with a specific purpose. || N
 |-
 | <code>listlockunspent</code> || &nbsp; || Returns list of temporarily unspendable outputs. || N
 |-
@@ -323,13 +323,13 @@ Then the importsaplingviewingkey can be used with this output. Requires wallet p
 |-
 | <code>listunspent</code> || [minconf=1] [maxconf=9999999] ['["addresses",...]'] || Returns array of unspent transaction outputs with between minconf and maxconf (inclusive) confirmations. Optionally filter to only include txouts paid to specified addresses. || N
 |-
-| <code>listwallets</code> || &nbsp; || ????????????? || ?
+| <code>listwallets</code> || &nbsp; || Returns a list of currently loaded wallets. || N
 |-
 | <code>lockunspent</code> || &lt;unlock&gt; &lt;'[{"txid":"txid","vout":n},...]'&gt; || Updates list of temporarily unspendable outputs. || Y
 |-
 | <code>rawdelegatestake</code> || &lt;stakingaddr&gt; &lt;amount&gt; [&lt;owner_addr&gt;] [ext_owner] [include_delegated] [from_shield] || ????? || ?
 |-
-| <code>rawshieldsendmany</code> || &lt;fromaddress&gt;  [&lt;address&gt;:...,.... ,&lt;amount&gt;:...,...] [ minconf fee ] || ????? || ?
+| <code>rawshieldsendmany</code> || &lt;fromaddress&gt;  [&lt;address&gt;:...,.... ,&lt;amount&gt;:...,...] [ minconf fee ] || Creates a transaction sending to many recipients (without committing it), and returns the hex string. Amounts are decimal numbers with at most 8 digits of precision. Change generated from a transparent addr flows to a new  transparent addr address, while change generated from a shield addr returns to itself. When sending coinbase UTXOs to a shield addr, change is not allowed. The entire value of the UTXO(s) must be consumed. Requires wallet passphrase to be set with walletpassphrase call. || N
 |-
 | <code>rescanblockchain</code> || &lt;start_height&gt; &lt;stop_height&gt; || rescans blockchain files from block start_height to block stop_height || Y
 |-
@@ -337,13 +337,9 @@ Then the importsaplingviewingkey can be used with this output. Requires wallet p
 |-
 | <code>sendtoaddress</code> || &lt;hemisaddress&gt; &lt;amount&gt; [comment] [comment-to] || Send an amount to a given address. &lt;amount&gt; is a real and is rounded to 8 decimal places. Returns the transaction ID &lt;txid&gt; if successful. || Y
 |-
-| <code>setautocombinetreshold</code> || &lt;enable&gt; [&lt;amount&gt;] || ????? || ?
+| <code>setautocombinetreshold</code> || &lt;enable&gt; [&lt;amount&gt;] || This will set the auto-combine threshold value. Wallet will automatically monitor for any coins with value below the threshold amount, and combine them if they reside with the same Hemis address. When auto-combine runs it will create a transaction, and therefore will be subject to transaction fees. || ?
 |-
 | <code>sethdseed</code> || [newkeypool &lt;seed&gt;] || ????? || ?
-|-
-| <code>setautocombinetreshold</code> || &lt;enable&gt; [&lt;amount&gt;] || ????? || ?
-|-
-| <code>setautocombinetreshold</code> || &lt;enable&gt; [&lt;amount&gt;] || ????? || ?
 |-
 | <code>setlabel</code> || &lt;hemisaddress&gt; &lt;label&gt; || Sets the label associated with the given address. Assigning an address that is already assigned to the same label will create a new address associated with that label. || N
 |-
