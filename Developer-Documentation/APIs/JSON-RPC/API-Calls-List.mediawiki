@@ -117,7 +117,36 @@ Required arguments are denoted inside &lt; and &gt; Optional arguments are insid
 |-
 | <code>quorumdkgstatus</code> || &nbsp; || ?????????? || ?
 |-
-
+!colspan="4" | Gamemaster
+|-
+| <code>creategamemasterbroadcast</code> || &lt;command&gt; ( &lt;alias&gt; ) || Creates a gamemaster broadcast message for one or all gamemasters configured in gamemaster.conf. Requires wallet passphrase to be set with walletpassphrase call. || N
+|-
+| <code>creategamemasterkey</code> || &nbsp; || Create a new gamemaster private key. || N
+|-
+| <code>decodegamemasterbroadcast</code> || &lt;hexstring&gt; || Command to decode gamemaster broadcast messages || N
+|-
+| <code>gamemastercurrent</code> || &nbsp; || ????????????????????? || N
+|-
+| <code>getgamemastercount</code> || &nbsp; || Get gamemaster count values. || N
+|-
+| <code>getgamemasteroutputs</code> || &nbsp; || Print all gamemaster transaction outputs. || N
+|-
+| <code>getgamemasterscores</code> || [blocks=10] || Print list of winning gamemaster by score. || N
+|-
+| <code>getgamemasterstatus</code> || &nbsp; || Print gamemaster status. || N
+|-
+| <code>getgamemasterwinners</code> || [blocks=10] [filter] || Print the gamemaster winners for the last ''n'' blocks || N
+|-
+| <code>initgamemaster</code> || &lt;privkey&gt; [ &lt;address&gt; ] || Initialize gamemaster on demand if it's not already initialized. || N
+|-
+| <code>listgamemasterconf</code> || [filter] || Print gamemaster.conf in JSON format. || N
+|-
+| <code>listgamemasters</code> || [filter] || Get a ranked list of gamemasters. Optional filter by txhash, status, or payment address. || N
+|-
+| <code>relaygamemasterbroadcast</code> || &lt;hexstring&gt; || Command to relay gamemaster broadcast messages || N
+|-
+| <code>startgamemaster</code> || &lt;local&#124;all&#124;many&#124;missing&#124;disabled&#124;alias&gt; &lt;lockwallet&gt; [alias] || Attempts to start one or more gamemaster(s). || Y/N
+|-
 
 ==Error Codes==
 
