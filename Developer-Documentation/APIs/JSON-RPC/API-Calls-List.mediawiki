@@ -282,7 +282,7 @@ Then the importsaplingviewingkey can be used with this output. Requires wallet p
 |-
 | <code>importaddress</code> || &lt;address&gt; [label] [rescan=true] || Adds an address or script (in hex) that can be watched as if it were in your wallet but cannot be used to spend. || Y
 |-
-| <code>importmulti/code> || &lt;requests&gt; [options] || ??????? || Y
+| <code>importmulti</code> || &lt;requests&gt; [options] || ??????? || Y
 |-
 | <code>importprivkey</code> || &lt;hemisPrivkey&gt; [label] [rescan=true] [is_staking_address=true] || Adds a private key (as returned by dumpprivkey) to your wallet. || Y
 |-
@@ -314,6 +314,54 @@ Then the importsaplingviewingkey can be used with this output. Requires wallet p
 |-
 | <code>listsinceblock</code> || [blockhash] [target-confirmations] [includeWatchonly=false] || Get all transactions in blocks since block [blockhash], or all transactions if omitted. || N
 |-
+| <code>liststakingaddresses</code> || &nbsp; || ????????????? || ?
+|-
+| <code>listtransactions</code> || [label] [count=10] [from=0] [includeWatchonly=false] || Returns up to [count] most recent transactions skipping the first [from] transactions for label [label]. If [label] not provided it'll return recent transactions from all labels.
+|| N
+|-
+| <code>listunspent</code> || [minconf=1] [maxconf=9999999] ['["addresses",...]'] || Returns array of unspent transaction outputs with between minconf and maxconf (inclusive) confirmations. Optionally filter to only include txouts paid to specified addresses. || N
+|-
+| <code>listwallets</code> || &nbsp; || ????????????? || ?
+|-
+| <code>lockunspent</code> || &lt;unlock&gt; &lt;'[{"txid":"txid","vout":n},...]'&gt; || Updates list of temporarily unspendable outputs. || Y
+|-
+| <code>rawdelegatestake</code> || &lt;stakingaddr&gt; &lt;amount&gt; [&lt;owner_addr&gt;] [ext_owner] [include_delegated] [from_shield] || ????? || ?
+|-
+| <code>rawshieldsendmany</code> || &lt;fromaddress&gt;  [&lt;address&gt;:...,.... ,&lt;amount&gt;:...,...] [ minconf fee ] || ????? || ?
+|-
+| <code>rescanblockchain</code> || &lt;start_height&gt; &lt;stop_height&gt; || rescans blockchain files from block start_height to block stop_height || Y
+|-
+| <code>sendmany</code> || {address:amount,...} [minconf=1] [comment] || Send multiple times. Amounts are double-precision floating point numbers || Y
+|-
+| <code>sendtoaddress</code> || &lt;hemisaddress&gt; &lt;amount&gt; [comment] [comment-to] || Send an amount to a given address. &lt;amount&gt; is a real and is rounded to 8 decimal places. Returns the transaction ID &lt;txid&gt; if successful. || Y
+|-
+| <code>setautocombinetreshold</code> || &lt;enable&gt; [&lt;amount&gt;] || ????? || ?
+|-
+| <code>sethdseed</code> || [newkeypool &lt;seed&gt;] || ????? || ?
+|-
+| <code>setautocombinetreshold</code> || &lt;enable&gt; [&lt;amount&gt;] || ????? || ?
+|-
+| <code>setautocombinetreshold</code> || &lt;enable&gt; [&lt;amount&gt;] || ????? || ?
+|-
+| <code>setlabel</code> || &lt;hemisaddress&gt; &lt;label&gt; || Sets the label associated with the given address. Assigning an address that is already assigned to the same label will create a new address associated with that label. || N
+|-
+| <code>setstakesplitthreshold</code> || &lt;value&gt; || This will set the output size of your stakes to never be below the given value. || Y
+|-
+| <code>settxfee</code> || &lt;amount&gt; || Set the transaction fee per kB. || N
+|-
+| <code>shieldsendmany</code> || {address:amount,...} [minconf=1] [fee] [subtract_fee_from] || ????? || Y
+|-
+| <code>signmessage</code> || &lt;hemisaddress&gt; &lt;message&gt; || Sign a message with the private key of an address. || Y
+|-
+| <code>upgradewallet</code> || &nbsp; || ????????????????? || ?
+|-
+| <code>viewshieldtransaction</code> || &lt;txid&gt; || ????????????????? || ?
+|-
+| <code>walletlock</code> || &nbsp; || Removes the wallet encryption key from memory, locking the wallet. || Y
+|-
+| <code>walletpassphrase</code> || &lt;passphrase&gt; &lt;timeout&gt; [anonymizeonly=false] || Stores the wallet decryption key in memory for 'timeout' seconds. || N
+|-
+| <code>walletpassphrasechange</code> || &lt;oldpassphrase&gt; &lt;newpassphrase&gt; || Changes the wallet passphrase from 'oldpassphrase' to 'newpassphrase'. || N
 
 ==Error Codes==
 
