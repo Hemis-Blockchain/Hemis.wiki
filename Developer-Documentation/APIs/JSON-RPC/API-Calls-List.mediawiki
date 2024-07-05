@@ -147,6 +147,36 @@ Required arguments are denoted inside &lt; and &gt; Optional arguments are insid
 |-
 | <code>startgamemaster</code> || &lt;local&#124;all&#124;many&#124;missing&#124;disabled&#124;alias&gt; &lt;lockwallet&gt; [alias] || Attempts to start one or more gamemaster(s). || Y/N
 |-
+!colspan="4" | Mining
+|-
+| <code>prioritisetransaction</code> || &lt;txid&gt; &lt;priority delta&gt; &lt;fee delta&gt; || Accepts the transaction into mined blocks at a higher (or lower) priority || N
+|-
+!colspan="4" | Network
+|-
+| <code>addnode</code> || &lt;node&gt; &lt;add&#124;remove&#124;onetry&gt; || Attempts add or remove a node from the addnode list. Or try a connection to a node once. || N
+|-
+| <code>clearbanned</code> || &nbsp; || '''version 1.1.1''' Clear all banned IPs. || N
+|-
+| <code>disconnectnode</code> || &lt;node&gt; || '''version 1.1.1''' Immediately disconnects from the specified node. || N
+|-
+| <code>getaddednodeinfo</code> || &lt;dns&gt; [node] || Returns information about the given added node, or all added nodes. Note that onetry addnodes are not listed here. If dns is false, only a list of added nodes will be provided, otherwise connected information will also be available. || N
+|-
+| <code>getconnectioncount</code> || &nbsp; || Returns the number of connections to other nodes. || N
+|-
+| <code>getnettotals</code> || &nbsp; || Returns information about network traffic, including bytes in, bytes out, and current time. || N
+|-
+| <code>getnetworkinfo</code> || &nbsp; || Returns an object containing various state info regarding P2P networking. || N
+|-
+| <code>getpeerinfo</code> || &nbsp; || Returns data about each connected network node as a json array of objects. || N
+|-
+| <code>listbanned</code> || &nbsp; || '''version 1.1.1''' List all banned IPs/Subnets. || N
+|-
+| <code>ping</code> || &nbsp; || Requests that a ping be sent to all other nodes, to measure ping time. || N
+|-
+| <code>setban</code> || &lt;ip(/netmask)&gt; &lt;add&#124;remove&gt; [bantime] [absolute] || '''version 1.1.1''' Attempts add or remove a IP/Subnet from the banned list. || N
+|-
+| <code>setnetworkactive</code> || &lt;true|false&gt; || Disable/enable all p2p network activity. || N
+|-
 
 ==Error Codes==
 
