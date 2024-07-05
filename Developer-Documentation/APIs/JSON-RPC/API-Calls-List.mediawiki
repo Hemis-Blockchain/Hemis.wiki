@@ -282,25 +282,7 @@ Then the importsaplingviewingkey can be used with this output. Requires wallet p
 |-
 | <code>importaddress</code> || &lt;address&gt; [label] [rescan=true] || Adds an address or script (in hex) that can be watched as if it were in your wallet but cannot be used to spend. || Y
 |-
-| <code>importmulti/code> || &lt;requests&gt; [options] || ??????? || Y
-|-
-| <code>importprivkey</code> || &lt;hemisPrivkey&gt; [label] [rescan=true] [is_staking_address=true] || Adds a private key (as returned by dumpprivkey) to your wallet. || Y
-|-
-| <code>importpubkey</code> || &lt;hemisPubkey&gt; [label] [rescan=true] || Adds a public key to your wallet. || ?
-|-
-| <code>importwallet</code> || &lt;filename&gt; || Imports keys from a wallet dump file (see dumpwallet). || Y
-|-
-| <code>keypoolrefill</code> || &lt;newsize&gt; || Fills the keypool. || Y
-|-
-| <code>listaddressgroupings</code> || &nbsp; || Returns all addresses in the wallet and info used for coincontrol. || N
-|-
-| <code>listcoldutxos</code> || [not_whitelisted || ???????? || N
-|-
-| <code>listdelegators</code> || [blacklist] || ???????????? || N
-|-
-| <code>listlabels</code> || [ &lt;purpose&gt; || ? || ?
-|-
-
+|
 
 ==Error Codes==
 
