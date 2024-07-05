@@ -248,7 +248,7 @@ Then the importsaplingviewingkey can be used with this output. Requires wallet p
 |-
 | <code>getaddressinfo</code> || &lt;address&gt; || Return information about the given HMS address. Some of the information will only be present if the address is in the active wallet. || N
 |-
-| <code>getautocombinethreshold</code> || &nbsp; || ?????????????????????? || ?
+| <code>getautocombinethreshold</code> || &nbsp; || Returns the current auto-combine threshold value.  || N
 |-
 | <code>getbalance</code> || [label] [minconf=1] [includeWatchonly=false] || If [label] is not specified, returns the server's total available balance.<br/>If [label] is specified, returns the balance in the label. || N
 |-
