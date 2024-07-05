@@ -81,7 +81,7 @@ Required arguments are denoted inside &lt; and &gt; Optional arguments are insid
 |-
 | <code>help</code> || [command] || List all commands, or get help for a specified command. || N
 |-
-| <code>spork</code> || [name] &lt;value&gt; || Return spork values or their active state || ?
+| <code>spork</code> || [name] &lt;value&gt; || Return spork values or their active state || N
 |-
 | <code>stop</code> || &nbsp; || Stop Hemis server. || N
 |-
@@ -159,8 +159,7 @@ Required arguments are denoted inside &lt; and &gt; Optional arguments are insid
 |-
 | <code>disconnectnode</code> || &lt;node&gt; || '''version 1.1.1''' Immediately disconnects from the specified node. || N
 |-
-| <code>getaddednodeinfo</code> || &lt;dns&gt; [node] || Returns information about the given added node, or all added nodes.
-(note that onetry addnodes are not listed here) If dns is false, only a list of added nodes will be provided, otherwise connected information will also be available. || N
+| <code>getaddednodeinfo</code> || &lt;dns&gt; [node] || Returns information about the given added node, or all added nodes. Note that onetry addnodes are not listed here. If dns is false, only a list of added nodes will be provided, otherwise connected information will also be available. || N
 |-
 | <code>getconnectioncount</code> || &nbsp; || Returns the number of connections to other nodes. || N
 |-
@@ -265,7 +264,7 @@ Then the importsaplingviewingkey can be used with this output. Requires wallet p
 |-
 | <code>getreceivedbyaddress</code> || &lt;hemisaddress&gt; [minconf=1] || Returns the amount received by &lt;hemisaddress&gt; in transactions with at least [minconf] confirmations. It correctly handles the case where someone has sent to the address in multiple transactions. Keep in mind that addresses are only ever used for receiving transactions. Works only for addresses in the local wallet, external addresses will always show 0. || N
 |-
-| <code>getreceivedbylabel</code> || &lt;label&gt; [minconf=1] || Returns the total amount received by addresses with [label] in transactions with at least [minconf] confirmations. If [label] not provided return will include all transactions to all labels.  || N
+| <code>getreceivedbylabel</code> || &lt;label&gt; [minconf=1] || Returns the total amount received by addresses with [label] in transactions with at least [minconf] confirmations. If [label] not provided return will include all transactions to all labels. || N
 |-
 | <code>getsaplingnotescount</code> || [minconf=1] || ????????????? || N
 |-
