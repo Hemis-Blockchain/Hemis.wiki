@@ -62,9 +62,12 @@ Your remote VPS is all set up and ready so all we have left to do is to start th
 - **1000+ tHMS**: You need to have slightly more than 1000 tHMS in your wallet to create a Gamemaster using the GUI.
 - **Hemis QT Wallet**: Make sure you have the latest version of the Hemis QT Wallet installed on your local machine.
 
-### Step 1: Download and Install Hemis QT Wallet
-1. **Download the latest Hemis QT Wallet** from the [Hemis official website](https://download.hemis.tech/).
-2. **Install and sync the wallet** by opening it and letting it fully synchronize with the Hemis blockchain. For Testnet, be sure to open the Hemis Core Testnet wallet with the orange icon.
+### Step 1: Download and Install Hemis Testnet Wallet
+1. **Download the latest Hemis testnet wallet** here:
+
+[https://github.com/Hemis-Blockchain/Hemis/releases/tag/GMTest](https://github.com/Hemis-Blockchain/Hemis/releases/tag/GMTest)
+
+2. **Install and sync the wallet** by opening it and letting it fully synchronize with the Hemis blockchain. Be sure to open the Hemis Core Testnet wallet with the orange icon.
 
 ### Step 2: Prepare Your Wallet
 1. **Generate a new Hemis address**:
