@@ -61,7 +61,7 @@ Once this is the case we're finished on the VPS and we'll go back to the local w
 
 ### Step 3: on your local machine
 
-Your remote VPS is all set up and ready so all we have left to do is to start the Gamemaster. Go to the GAMEMASTERS tab. If your collateral transaction does not yet have 15 confirmations you'll need to wait a bit. If it does have enough confirmations you can click the three dots next to your Gamemaster and click **Start**. You will see its status change from `MISSING`to `PRE_ENABLED`. The network will take some time to confirm that your Gamemaster is online. This can take up to a couple of hours so check back later. Once its active the status will change to `ENABLED`.
+Your remote VPS is all set up and ready so all we have left to do is to start the Gamemaster. Go to the GAMEMASTERS tab. If your collateral transaction does not yet have 15 confirmations you'll need to wait a bit. If it does have enough confirmations you can click the three dots next to your Gamemaster and click **Start**. You will see its status change to `PRE_ENABLED`. The network will take some time to confirm that your Gamemaster is online. This can take from 15 minutes up to a couple of hours so check back later. Once its active the status will change to `ENABLED`.
 
 ## Method 2: Local machine
 
@@ -125,6 +125,6 @@ Your remote VPS is all set up and ready so all we have left to do is to start th
    - Go to the "Gamemasters" tab.
    - Wait until at least 30 confirmations have occurred since you sent the collateral transaction.
    - Click the three dots to the right of the new Gamemaster and click `Start`.
-   - If everything went correctly, your Gamemaster's status should change to `PRE_ENABLED`. It will take up to a couple of hours for the network to confirm that your Gamemaster is online. When that happens the status will change to `ENABLED`.
+   - If everything went correctly, your Gamemaster's status should change to `PRE_ENABLED`. It will take from 15 minutes up to a couple of hours for the network to confirm that your Gamemaster is online. When that happens the status will change to `ENABLED`.
 
 Your gamemaster should now be running and contributing to the Hemis testnet. For more detailed troubleshooting and advanced configurations, visit us on Discord at [Hemis Testnet Channel](https://discord.com/channels/1114568143835246732/1238046374164168766).
