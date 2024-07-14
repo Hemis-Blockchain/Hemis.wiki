@@ -30,16 +30,16 @@ To do this we'll first open the conf in a text editor. Enter the following comma
 `nano ~/.Hemis/Hemis.conf`
 
 You will see that there is some information already there. Navigate to the bottom of the file with your arrow keys and on a **new line** paste in the data we just copied from the local wallet. It should now look like this:
-
+<pre>
 `daemon=1`
-`testnet=1`
-`rpcuser=`
-`rpcpassword=`
-`gamemaster=1`
-`externalip=159.223.30.23`
-`gamemasteraddr=159.223.30.23:51474`
-`gamemasterprivkey=93Rpxx2AP2TApxcDmPfkeiosmG9dtvdfKMMJ1ziZbzSQ5Eu7kPp`
-
+testnet=1
+rpcuser=
+rpcpassword=
+gamemaster=1
+externalip=159.223.30.23
+gamemasteraddr=159.223.30.23:51474
+gamemasterprivkey=93Rpxx2AP2TApxcDmPfkeiosmG9dtvdfKMMJ1ziZbzSQ5Eu7kPp`
+</pre>
 Press **CTRL+x** to close the file and press **y** then **enter** when asked to save changes.
 
 We'll now make sure the firewall allows connections by typing in this command:
