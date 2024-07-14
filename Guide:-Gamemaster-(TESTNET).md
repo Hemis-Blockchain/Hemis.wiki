@@ -53,7 +53,7 @@ You'll see a message stating "Hemis server is starting". We'll need to wait for 
 
 `Hemis-cli getinfo`
 
-This will return a lot of information. The number behind '"blocks:" should be the same as the block height on the Hemis testnet explorer:
+This will return a lot of information. The number behind `"blocks:"` should be the same as the block height on the Hemis testnet explorer:
 
 [https://testnet.hemis.tech/](https://testnet.hemis.tech/)
 
