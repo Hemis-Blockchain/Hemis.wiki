@@ -4,15 +4,7 @@ This is a guide on how to install a Gamemaster on Hemis testnet. If you're looki
 
 You will need a clean VPS with 1GB ram running Ubuntu. Don't try this on a VPS that is already running Hemis. It will break stuff. Make sure your local testnet wallet contains at least 1001 tHMS. You don't need coins in the VPS wallet.
 
-### Step 1: on your VPS
-
-First of all you will login to your VPS and paste in the following command:
-
-`wget https://raw.githubusercontent.com/Hemis-Blockchain/Hemis/test/vps-install.sh && bash vps-install.sh`
-
-This will run a modified version of the Hemis install script. Wait for it to finish and go back to your local machine.
-
-### Step 2: on your local machine
+### Step 1: on your local machine
 
 Make sure you have the latest Hemis testnet wallet installed. You can find it here:
 
@@ -22,9 +14,16 @@ Start the wallet and open the tab **GAMEMASTERS** and click **Create Gamemaster 
 
 You will see your newly created gamemaster in the Gamemasters list. Now **click the three dots** next to your Gamemaster and select **Info**. This displays a screen with various information about your Gamemaster. At the bottom you will see **Export data to run the Gamemaster on a remote server**. There is a copy icon next to it. **Click** that and click **OK** on the next screen. We will need this data on the VPS.
 
-### Step 3: on your VPS
+### Step 2: on your VPS
 
-We will need to add the data we just copied from the local wallet to the conf file on the VPS.
+
+First of all you will login to your VPS and paste in the following command:
+
+`wget https://raw.githubusercontent.com/Hemis-Blockchain/Hemis/test/vps-install.sh && bash vps-install.sh`
+
+This will run a modified version of the Hemis install script. Wait for it to finish.
+
+Now we will need to add the data we just copied from the local wallet to the conf file on the VPS.
 To do this we'll first open the conf in a text editor. Enter the following command:
 
 `nano ~/.Hemis/Hemis.conf`
@@ -60,7 +59,7 @@ This will return a lot of information. The number behind '"blocks:" should be th
 
 Once this is the case we're finished on the VPS and we'll go back to the local wallet.
 
-### Step 4: on your local machine
+### Step 3: on your local machine
 
 Your remote VPS is all set up and ready so all we have left to do is to start the Gamemaster. Go to the GAMEMASTERS tab. If your collateral transaction does not yet have 15 confirmations you'll need to wait a bit. If it does have enough confirmations you can click the three dots next to your Gamemaster and click **Start**. You will see its status change from `MISSING`to `PRE_ENABLED`. The network will take some time to confirm that your Gamemaster is online. This can take up to a couple of hours so check back later. Once its active the status will change to `ENABLED`.
 
