@@ -50,7 +50,13 @@ Finally, we'll start Hemis with the following command:
 
 `Hemisd`
 
-You'll see a message stating "Hemis server is starting". We're finished on the VPS and we'll go back to the local wallet.
+You'll see a message stating "Hemis server is starting". We'll need to wait for Hemis to fully synchronise before we continue. This will take 5 or 10 minutes usually. You can check whether Hemis is synchronised by typing:
+
+`Hemis-cli getinfo`
+
+This will return a lot of information. The number behind '"blocks:" should be the same as on the [Hemis testnet explorer.](testnet.hemis.tech) 
+
+We're finished on the VPS and we'll go back to the local wallet.
 
 ### Step 4: on your local machine
 
