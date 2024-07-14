@@ -52,9 +52,9 @@ Finally, we'll start Hemis with the following command:
 
 You'll see a message stating "Hemis server is starting". We're finished on the VPS and we'll go back to the local wallet.
 
-### On your local wallet
+### On your local machine
 
-Your remote VPS is all set up and ready so all we have left to do is to start the Gamemaster. Go to the GAMEMASTERS tab. If your collateral transaction does not yet have 15 confirmations you'll need to wait a bit. If it does have enough confirmations you can click the three dots next to your Gamemaster and click `Start`. You will see its status change from `MISSING`to `PRE_ENABLED`. The network will take some time to confirm that your Gamemaster is online. This can take up to a couple of hours so check back later. Once its active the status will change to `ENABLED`.
+Your remote VPS is all set up and ready so all we have left to do is to start the Gamemaster. Go to the GAMEMASTERS tab. If your collateral transaction does not yet have 15 confirmations you'll need to wait a bit. If it does have enough confirmations you can click the three dots next to your Gamemaster and click **Start**. You will see its status change from `MISSING`to `PRE_ENABLED`. The network will take some time to confirm that your Gamemaster is online. This can take up to a couple of hours so check back later. Once its active the status will change to `ENABLED`.
 
 ## Method 2: Local machine
 
