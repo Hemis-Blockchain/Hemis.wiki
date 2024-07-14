@@ -2,7 +2,7 @@ This is a guide on how to install a Gamemaster on Hemis testnet. If you're looki
 
 ## Method 1: VPS
 
-For this to work you will need a clean VPS with 1GB ram running Ubuntu. Don't try this on a VPS that is already running Hemis. It will break stuff. Make sure your local testnet wallet contains at least 1001 tHMS. You do not need coins in the remote VPS wallet.
+For this to work you will need a clean VPS with 1GB ram running Ubuntu. Don't try this on a VPS that is already running Hemis. It will break stuff. Make sure your local testnet wallet contains at least 1001 tHMS. You don't need coins in the VPS wallet.
 
 ### Step 1: on your VPS
 
