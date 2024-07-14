@@ -4,7 +4,7 @@ This is a guide on how to install a Gamemaster on Hemis testnet. If you're looki
 
 For this to work you will need a clean VPS. Don't try this on a VPS that is already running Hemis. It will break stuff. Make sure your testnet wallet contains at least 1001 tHMS. 
 
-### On your VPS
+### Step 1: on your VPS
 
 First of all you will login to your VPS and paste in the following command:
 
@@ -12,7 +12,7 @@ First of all you will login to your VPS and paste in the following command:
 
 This will run a modified version of the Hemis install script. Wait for it to finish and go back to your local machine.
 
-### On your local machine
+### Step 2: on your local machine
 
 Make sure you have the latest Hemis testnet wallet installed. You can find it here:
 
@@ -22,7 +22,7 @@ Start the wallet and open the tab **GAMEMASTERS** and click **Create Gamemaster 
 
 You will see your newly created gamemaster in the Gamemasters list. Now **click the three dots** next to your Gamemaster and select **Info**. This displays a screen with various information about your Gamemaster. At the bottom you will see **Export data to run the Gamemaster on a remote server**. There is a copy icon next to it. **Click** that and click **OK** on the next screen. We will need this data on the VPS.
 
-### On your VPS
+### Step 3: on your VPS
 
 We will need to add the data we just copied from the local wallet to the conf file on the VPS.
 To do this we'll first open the conf in a text editor. Enter the following command:
@@ -52,7 +52,7 @@ Finally, we'll start Hemis with the following command:
 
 You'll see a message stating "Hemis server is starting". We're finished on the VPS and we'll go back to the local wallet.
 
-### On your local machine
+### Step 4: on your local machine
 
 Your remote VPS is all set up and ready so all we have left to do is to start the Gamemaster. Go to the GAMEMASTERS tab. If your collateral transaction does not yet have 15 confirmations you'll need to wait a bit. If it does have enough confirmations you can click the three dots next to your Gamemaster and click **Start**. You will see its status change from `MISSING`to `PRE_ENABLED`. The network will take some time to confirm that your Gamemaster is online. This can take up to a couple of hours so check back later. Once its active the status will change to `ENABLED`.
 
@@ -95,7 +95,7 @@ Your remote VPS is all set up and ready so all we have left to do is to start th
    - Paste the copied text into a new, blank file, then save it as `Hemis.conf` (note the capital H) in the Hemis data directory (usually found at `%APPDATA%\Hemis` on Windows).
    - You should not need to make any changes to the `gamemaster.conf` file which is saved by default in the `%APPDATA%\Hemis\testnet5` folder on Windows.
 
-#### Step 4: Open and Forward Port on Firewall
+### Step 4: Open and Forward Port on Firewall
 1. **Open port 51474 on the firewall**:
    - For Ubuntu, use:
      ```
@@ -113,7 +113,7 @@ Your remote VPS is all set up and ready so all we have left to do is to start th
      - **Protocol**: TCP/UDP or just TCP.
    - Save the changes and restart your router if necessary.
 
-#### Step 5: Start the Gamemaster
+### Step 5: Start the Gamemaster
 1. **Start the Gamemaster from the local QT wallet**:
    - Go to the "Gamemasters" tab.
    - Wait until at least 30 confirmations have occurred since you sent the collateral transaction.
