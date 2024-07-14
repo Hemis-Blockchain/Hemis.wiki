@@ -58,7 +58,7 @@ This will return a lot of information. The number behind '"blocks:" should be th
 
 [https://testnet.hemis.tech/](https://testnet.hemis.tech/)
 
-We're finished on the VPS and we'll go back to the local wallet.
+Once this is the case we're finished on the VPS and we'll go back to the local wallet.
 
 ### Step 4: on your local machine
 
