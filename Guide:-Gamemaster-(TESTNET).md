@@ -14,6 +14,10 @@ This will run a modified version of the Hemis install script.
 
 ### On your local wallet
 
+Make sure you have the latest Hemis testnet release installed. You can find it here:
+
+[https://github.com/Hemis-Blockchain/Hemis/releases/tag/GMTest](https://github.com/Hemis-Blockchain/Hemis/releases/tag/GMTest)
+
 Open the tab **GAMEMASTERS** and click **Create Gamemaster Controller**. This will open a pop up window. Here you will give your Gamemaster a name (anything you like). Next you will enter the IP address of your VPS. The port is already filled in. Clicking **next** will close the pop up and send a transaction containing to collateral to your own wallet. This transaction will take 15 confirmations but you can continue the guide in the meantime.
 
 You will see your newly created gamemaster in the Gamemasters list. Now **click the three dots** next to your Gamemaster and select **Info**. This displays a screen with various information about your Gamemaster. At the bottom you will see **Export data to run the Gamemaster on a remote server**. There is a copy icon next to it. **Click** that and click **OK** on the next screen. We will need this data on the VPS.
