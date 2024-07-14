@@ -54,7 +54,7 @@ You'll see a message stating "Hemis server is starting". We'll need to wait for 
 
 `Hemis-cli getinfo`
 
-This will return a lot of information. The number behind '"blocks:" should be the same as on the [Hemis testnet explorer.](testnet.hemis.tech) 
+This will return a lot of information. The number behind '"blocks:" should be the same as the block height on the [Hemis testnet explorer.](https://testnet.hemis.tech/) 
 
 We're finished on the VPS and we'll go back to the local wallet.
 
