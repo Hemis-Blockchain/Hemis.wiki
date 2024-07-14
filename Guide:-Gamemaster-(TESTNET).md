@@ -31,7 +31,7 @@ To do this we'll first open the conf in a text editor. Enter the following comma
 
 You will see that there is some information already there. Navigate to the bottom of the file with your arrow keys and on a **new line** paste in the data we just copied from the local wallet. It should now look like this:
 <pre>
-daemon=1`
+daemon=1
 testnet=1
 rpcuser=
 rpcpassword=
