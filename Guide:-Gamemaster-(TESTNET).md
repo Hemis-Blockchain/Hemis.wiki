@@ -63,6 +63,22 @@ Once this is the case we're finished on the VPS and we'll go back to the local w
 
 Your remote VPS is all set up and ready so all we have left to do is to start the Gamemaster. Go to the GAMEMASTERS tab. If your collateral transaction does not yet have 15 confirmations you'll need to wait a bit. If it does have enough confirmations you can click the three dots next to your Gamemaster and click **Start**. You will see its status change to `PRE_ENABLED`. The network will take some time to confirm that your Gamemaster is online. This can take from 15 minutes up to a couple of hours so check back later. Once its active the status will change to `ENABLED`.
 
+If you want to make sure it all worked out. You can go to your VPS and issue the following command:
+
+`Hemis-cli getgamemasterstatus`
+
+It should return something like this:
+
+`{
+  "txhash": "9fd1f6fd44ed16450bec26910e896aa6e3c62a5c3147b505adcd92d7fc495d1f",
+  "outputidx": 0,
+  "netaddr": "159.223.224.195:51474",
+  "addr": "yJC3RC8YR4vUReFpBPWEBUaRd8iBSYtuaL",
+  "status": 4,
+  "message": "Gamemaster successfully started"
+}`
+
+
 ## Method 2: Local machine
 
 ### Requirements
