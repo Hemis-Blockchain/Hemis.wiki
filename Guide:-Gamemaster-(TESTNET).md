@@ -68,16 +68,16 @@ If you want to make sure it all worked out. You can go to your VPS and issue the
 `Hemis-cli getgamemasterstatus`
 
 It should return something like this:
-
-`{
+<pre>
+{
   "txhash": "9fd1f6fd44ed16450bec26910e896aa6e3c62a5c3147b505adcd92d7fc495d1f",
   "outputidx": 0,
   "netaddr": "159.223.224.195:51474",
   "addr": "yJC3RC8YR4vUReFpBPWEBUaRd8iBSYtuaL",
   "status": 4,
   "message": "Gamemaster successfully started"
-}`
-
+}
+</pre>
 
 ## Method 2: Local machine
 
