@@ -1,4 +1,9 @@
+## Introduction
+
 This is a guide on how to install a Gamemaster on Hemis testnet. If you're looking to install a Gamemaster on main net please refer to the main net guide. This guide will cover two ways on how to set up a testnet Gamemaster. One using your local machine and one using your local machine and a remote VPS. Using a VPS is generally considered best since for a Gamemaster to function properly it needs to be online 24/7.
+
+If you need testnet coins you can use the bot in the Hemis Discord. Simply use `!register` to register and then request testnet coins with `
+!tHMS <your testnet address>` and the bot will send you 5000 tHMS.
 
 ## Method 1: VPS
 
