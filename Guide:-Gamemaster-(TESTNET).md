@@ -69,7 +69,7 @@ Your remote VPS is all set up and ready so all we have left to do is to start th
 - **1001 tHMS**: You need to have 1001 tHMS in your wallet to create a Gamemaster using the GUI.
 - **Hemis QT Wallet**: Make sure you have the latest version of the Hemis Core wallet installed on your local machine.
 
-### Step 1: Download and Install Hemis Cpre Wallet
+### Step 1: Download and Install Hemis Core Wallet
 1. **Download the latest Hemis Core wallet** here:
 
 [https://github.com/Hemis-Blockchain/Hemis/releases/latest](https://github.com/Hemis-Blockchain/Hemis/releases/latest)
