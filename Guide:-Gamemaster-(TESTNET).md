@@ -139,7 +139,7 @@ It should return something like this:
 ### Step 5: Start the Gamemaster
 1. **Start the Gamemaster from the local QT wallet**:
    - Go to the "Gamemasters" tab.
-   - Wait until at least 30 confirmations have occurred since you sent the collateral transaction.
+   - Wait until at least 15 confirmations have occurred since you sent the collateral transaction.
    - Click the three dots to the right of the new Gamemaster and click `Start`.
    - If everything went correctly, your Gamemaster's status should change to `PRE_ENABLED`. It will take from 15 minutes up to a couple of hours for the network to confirm that your Gamemaster is online. When that happens the status will change to `ENABLED`.
 
