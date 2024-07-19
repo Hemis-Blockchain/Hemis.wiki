@@ -104,7 +104,7 @@ These commands are accurate as of Hemis Core version '''v1.1.1'''.
 |-
 | &nbsp; || -peerbloomfilters || Support filtering of blocks and transaction with bloom filters (default: 1)
 |-
-| &nbsp; || -port=&lt;port&gt; || Listen for connections on &lt;port&gt; (default: 51472 or testnet: 51474)
+| &nbsp; || -port=&lt;port&gt; || Listen for connections on &lt;port&gt; (default: 49165 or testnet: 51474)
 |-
 | &nbsp; || -proxy=&ltip:port&gt; || Connect through SOCKS5 proxy
 |-
@@ -217,7 +217,7 @@ These commands are accurate as of Hemis Core version '''v1.1.1'''.
 |-
 | &nbsp; || -gamemasterprivkey=&lt;privkey&gt; || Set the gamemaster private key
 |-
-| &nbsp; || -gamemasteraddr=&lt;addr&gt; || Set external address:port to get to this gamemaster (example: 128.127.106.235:51472)
+| &nbsp; || -gamemasteraddr=&lt;addr&gt; || Set external address:port to get to this gamemaster (example: 128.127.106.235:49165)
 |-
 | &nbsp; || -budgetvotemode=&lt;mode&gt; || Change automatic finalized budget voting behavior. mode=auto: Vote for only exact finalized budget match to my generated budget. (string, default: auto)
 |-
