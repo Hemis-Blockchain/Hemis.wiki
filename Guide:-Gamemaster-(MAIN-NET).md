@@ -83,7 +83,7 @@ It should return something like this:
 ## Method 2: Local machine
 
 ### Requirements
-- **1000+ HMS**: You need to have 1000 tHMS in your wallet to create a Gamemaster using the GUI, plus some change for network fees.
+- **1000+ HMS**: You need to have 1000 HMS in your wallet to create a Gamemaster using the GUI, plus some change for network fees.
 - **Hemis QT Wallet**: Make sure you have the latest version of the Hemis Core wallet installed on your local machine.
 
 ### Step 1: Download and Install Hemis Core Wallet
