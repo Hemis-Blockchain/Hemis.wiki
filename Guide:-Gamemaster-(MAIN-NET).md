@@ -37,14 +37,14 @@ rpcuser=
 rpcpassword=
 gamemaster=1
 externalip=159.223.30.23
-gamemasteraddr=159.223.30.23:51474
+gamemasteraddr=159.223.30.23:49165
 gamemasterprivkey=93Rpxx2AP2TApxcDmPfkeiosmG9dtvdfKMMJ1ziZbzSQ5Eu7kPp
 </pre>
 Press **CTRL+x** to close the file and press **y** then **enter** when asked to save changes.
 
 We'll now make sure the firewall allows connections by typing in this command:
 
-`sudo ufw allow 51474`
+`sudo ufw allow 49165`
 
 Finally, we'll start Hemis with the following command:
 
@@ -73,7 +73,7 @@ It should return something like this:
 {
   "txhash": "9fd1f6fd44ed16450bec26910e896aa6e3c62a5c3147b505adcd92d7fc495d1f",
   "outputidx": 0,
-  "netaddr": "159.223.224.195:51474",
+  "netaddr": "159.223.224.195:49165",
   "addr": "yJC3RC8YR4vUReFpBPWEBUaRd8iBSYtuaL",
   "status": 4,
   "message": "Gamemaster successfully started"
@@ -107,7 +107,7 @@ It should return something like this:
 2. **Set Gamemaster Name**:
    - In the dialog that appears, type a unique name for your Gamemaster and press "Next".
 3. **Set Gamemaster IP and Port**:
-   - In the dialog boxes that appear, enter your IP address and keep port 51474 set as the port.
+   - In the dialog boxes that appear, enter your IP address and keep port 49165 set as the port.
    - If you do not know your IP address, use a service like [Whatismyip.com](https://whatismyipaddress.com/) to find it.
    - Click "Next". If you entered the Gamemaster IP and port correctly, and your wallet contains at least 1000 HMS plus the transaction fee, the wallet will create the collateral transaction and update the Gamemaster.conf file automatically.
 
@@ -120,19 +120,19 @@ It should return something like this:
    - You should not need to make any changes to the `gamemaster.conf` file which is saved by default in the `%APPDATA%\Hemis\` folder on Windows.
 
 ### Step 4: Open and Forward Port on Firewall
-1. **Open port 51474 on the firewall**:
+1. **Open port 49165 on the firewall**:
    - For Ubuntu, use:
      ```
-     sudo ufw allow 51474
+     sudo ufw allow 49165
      ```
    - For other systems, consult your firewall documentation for the equivalent command.
-2. **Forward port 51474 to your local host**:
+2. **Forward port 49165 to your local host**:
    - Access your router settings by entering the router's IP address into your web browser. This is typically something like `192.168.1.1` or `192.168.0.1`.
    - Log in with your username and password.
    - Locate the port forwarding section. This might be under "Advanced," "Security," or "NAT" settings.
    - Create a new port forwarding rule:
      - **Service Name**: Hemis Gamemaster
-     - **Port Range**: 51474
+     - **Port Range**: 49165
      - **Local IP**: The IP address of your computer running the Hemis-QT. You can find this local IP address in your router settings or in a Windows command line with command `ipconfig`
      - **Protocol**: TCP/UDP or just TCP.
    - Save the changes and restart your router if necessary.
