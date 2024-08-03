@@ -136,6 +136,7 @@ It should return something like this:
      - **Local IP**: The IP address of your computer running the Hemis-QT. You can find this local IP address in your router settings or in a Windows command line with command `ipconfig`
      - **Protocol**: TCP/UDP or just TCP.
    - Save the changes and restart your router if necessary.
+   - Verify that port 49165 is `OPEN` on a service like [Portchecker.co](https://portchecker.co/).
 
 ### Step 5: Start the Gamemaster
 1. **Start the Gamemaster from the local QT wallet**:
