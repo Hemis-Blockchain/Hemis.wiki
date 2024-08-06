@@ -93,14 +93,7 @@ It should return something like this:
 
 2. **Install and sync the wallet** by opening it and letting it fully synchronize with the Hemis blockchain. Be sure to open the Hemis Core Main Net wallet with the white icon.
 
-### Step 2: Prepare Your Wallet
-1. **Generate a new Hemis address**:
-   - Open the QT wallet.
-   - Go to the "Receive" tab.
-   - Click "Generate Address" and label it appropriately.
-2. **Send 1000+ HMS to the wallet to cover the setup and transaction fees**.
-
-### Step 3: Create the Gamemaster
+### Step 2: Create the Gamemaster
 1. **Switch to the Gamemasters tab in the wallet software**:
    - Click on "Create Gamemaster Controller" on that tab.
    - Click "Next".
@@ -119,7 +112,7 @@ It should return something like this:
    - Paste the copied text into a new, blank file, then save it as `Hemis.conf` (note the capital H) in the Hemis data directory (usually found at `%APPDATA%\Hemis` on Windows).
    - You should not need to make any changes to the `gamemaster.conf` file which is saved by default in the `%APPDATA%\Hemis\` folder on Windows.
 
-### Step 4: Open and Forward Port on Firewall
+### Step 3: Open and Forward Port on Firewall
 1. **Open port 49165 on the firewall**:
    - For Ubuntu, use:
      ```
@@ -138,7 +131,7 @@ It should return something like this:
    - Save the changes and restart your router if necessary.
    - Verify that port 49165 is `OPEN` on a service like [Portchecker.co](https://portchecker.co/).
 
-### Step 5: Start the Gamemaster
+### Step 4: Start the Gamemaster
 1. **Start the Gamemaster from the local QT wallet**:
    - Go to the "Gamemasters" tab.
    - Wait until at least 15 confirmations have occurred since you sent the collateral transaction.
