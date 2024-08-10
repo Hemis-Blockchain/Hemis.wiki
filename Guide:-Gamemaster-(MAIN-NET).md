@@ -110,6 +110,7 @@ It should return something like this:
    - At the bottom of the Gamemaster Information page that displays, click the `Copy` icon to the right of `Export data to run the Gamemaster on a remote server`.
    - Open Notepad or your favorite text editor.
    - Paste the copied text into a new, blank file, then save it as `Hemis.conf` (note the capital H) in the Hemis data directory (usually found at `%APPDATA%\Hemis` on Windows).
+   - Once you have saved the `Hemis.conf` file, you need to exit your Hemis wallet and restart it before the GM can be initialized.
    - You should not need to make any changes to the `gamemaster.conf` file which is saved by default in the `%APPDATA%\Hemis\` folder on Windows.
 
 ### Step 3: Open and Forward Port on Firewall
