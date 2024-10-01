@@ -14,7 +14,7 @@ You can install Electrum Hemis for Android by downloading the app from the Googl
 
 [https://play.google.com/store/apps/details?id=tech.hemis.electrumhms](https://play.google.com/store/apps/details?id=tech.hemis.electrumhms)
 
-Please always make sure you are dealing with the actual app, by double checking the developer.
+Please always make sure you are dealing with the actual app, by double checking the developer. It should say `Hemis.tech`.
 
 If you cannot or don't want to install through the Google Play Store you can also download the .aab from Hypermist's (the dev) github and install manually. You'll need to change some settings on your Android device to allow for installs from untrusted sources so please google that up. The link for the .aab is here:
 
