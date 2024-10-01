@@ -4,10 +4,6 @@ Electrum Hemis is a port of the popular Electrum light wallet that was originall
 
 This is a wallet for Android, intended for use on your mobile telephone or tablet.
 
-# Why was Electrum ported to Hemis?
-
-The Electrum infrastructure offers a lot beyond the basic light wallet. It will allow support for hardware wallets such as Trezor and Ledger, it supports Android and will be a building block for other future services.
-
 # Should I download this wallet?
 
 If you want to try it out: sure. Its is not intended as a replacement for the Hemis Core wallet though. The Electrum Hemis wallet for Android is very basic, and only supports basic transactions. You will not be able to stake, run Gamemasters or participate in the DAO through the Electrum wallet. It will, however, allow you to send and receive transactions on your mobile device.
