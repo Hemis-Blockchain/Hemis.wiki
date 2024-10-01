@@ -10,7 +10,7 @@ The Electrum infrastructure offers a lot beyond the basic light wallet. It will 
 
 # Should I download this wallet?
 
-If you want to try it out: sure. Its is not intended as a replacement for the Hemis Core wallet though. The Electrum Hemis wallet is very basic, and only supports basic transactions. You will not be able to stake, run Gamemasters or participate in the DAO through the Electrum wallet. It will, however, allow you to send and receive transactions on your mobile device.
+If you want to try it out: sure. Its is not intended as a replacement for the Hemis Core wallet though. The Electrum Hemis wallet for Android is very basic, and only supports basic transactions. You will not be able to stake, run Gamemasters or participate in the DAO through the Electrum wallet. It will, however, allow you to send and receive transactions on your mobile device.
 
 # How do I install it and how does it work?
 
