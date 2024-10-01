@@ -38,7 +38,7 @@ The next screen will ask you what kind of wallet you want to make. You can again
 
 ![Screenshot_20241002-005945_Electrum-HMS](https://github.com/user-attachments/assets/e431560d-ce90-4d68-97ce-075d3ef52230)
 
-You'll now be asked whether you want to restore an existing wallet or make a new one. For the purpose of this guide we'll make a new one an leave this at `New  
+You'll now be asked whether you want to restore an existing wallet or make a new one. For the purpose of this guide we'll make a new one an leave this at `Standard Wallet`  
 
 For a full and detailed explanation of all the functionality of the Electrum wallet we'd like to refer you to the official Electrum documentation over at `Create a new seed` and press `Next`.
 
