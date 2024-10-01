@@ -10,7 +10,7 @@ If you want to try it out: sure. Its is not intended as a replacement for the He
 
 # How do I install it and how does it work?
 
-You can install Electrum Hemis by downloading the app from the Google Play Store:
+You can install Electrum Hemis for Android by downloading the app from the Google Play Store:
 
 [https://play.google.com/store/apps/details?id=tech.hemis.electrumhms](https://play.google.com/store/apps/details?id=tech.hemis.electrumhms)
 
