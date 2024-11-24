@@ -7,7 +7,7 @@ If you need testnet coins you can use the bot in the Hemis Discord. Simply use `
 
 ## Method 1: VPS
 
-You will need a clean VPS with 1GB ram running Ubuntu. Don't try this on a VPS that is already running Hemis. It will break stuff. Make sure your local testnet wallet contains at least 1001 tHMS. You don't need coins in the VPS wallet.
+You will need a clean VPS with 2GB ram running Ubuntu. Don't try this on a VPS that is already running Hemis. It will break stuff. Make sure your local testnet wallet contains at least 1001 tHMS. You don't need coins in the VPS wallet.
 
 ### Step 1: on your local machine
 
