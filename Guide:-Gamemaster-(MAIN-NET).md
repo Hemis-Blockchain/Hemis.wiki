@@ -4,7 +4,7 @@ This is a guide on how to install a Gamemaster on Hemis Main Net. If you're look
 
 ## Method 1: VPS
 
-You will need a clean VPS with 1GB ram running Ubuntu. Make sure your local Hemis wallet contains at least 1000 HMS (1000 plus change for network fees). You don't need coins in the VPS wallet.
+You will need a clean VPS with 2GB ram running Ubuntu. Make sure your local Hemis wallet contains at least 1000 HMS (1000 plus change for network fees). You don't need coins in the VPS wallet.
 
 ### Step 1: on your local machine
 
