@@ -1,4 +1,4 @@
-This is a short guide on how to install Hemis from the command line on most Linux distributions.
+This is a short guide on how to install Hemis from the command line on most Linux distributions. We recommend a clean install with at least 2 GB RAM.
 
 == VPS ==
 
