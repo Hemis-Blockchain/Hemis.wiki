@@ -24,7 +24,7 @@ In 2023 a second fork from PIVX was conducted and development began using the ne
 Initial 'proof of concept' testing was successful and by the end of 2023 it was decided that the Hemis blockchain was ready to be made public.
 
 The team collectively refused to accept venture capital or conduct an ICO in order to kickstart the chain. 
-Instead it conducted an airdrop in which 951 recepients from all over the globed received 388 tokens each with the specific instruction to stake them.
+Instead it conducted an airdrop early 2024 in which 951 recepients from all over the globed received 388 tokens each with the specific instruction to stake them.
 
 It worked. The blockchain was kickstarted and has since been purring like a kitten ever since. 
 Many milestones have since been added in 2024 including the token becoming tradable on Xeggex.
