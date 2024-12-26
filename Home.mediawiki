@@ -20,7 +20,7 @@ BlockMechanic's sudden passing was an immense blow to the project. Hemis did how
 After many meetings the team realized that it would not be able to recreate what Blockmechanic had envisioned.
 The team realized it would have to come up with its own vision of how to tackle the impossible problem it set out to solve.
 
-In 2023 a second fork from PIVX was conducted and development began using the new concepts. 
+In 2023 a second fork from PIVX was conducted and development began using these new concepts. 
 Initial 'proof of concept' testing was successful and by the end of 2023 it was decided that the Hemis blockchain was ready to be made public.
 
 The team collectively refused to accept venture capital or conduct an ICO in order to kickstart the chain. 
