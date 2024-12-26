@@ -12,7 +12,7 @@ Most have no application whatsoever and either serve as an investment vehicle or
 
 Daniel Ames and Fabian Olesen assembled a team to take up the challenge. 
 
-An initial fork from PIVX was conducted in 2021 and development started with BlockMechanic as the lead developer. Progress was not easy but progress was made. Proof of concept builds were actively being tested by the team by end of 2022 but then disaster struck. After a short illness, BlockMechanic suddenly passed away.
+An initial fork from PIVX was conducted in 2021 and development started with BlockMechanic as the lead developer. Progress was not easy but progress was made. Proof of concept builds were actively being tested by the team by the end of 2022 but then disaster struck. After a short illness, BlockMechanic suddenly passed away.
 
 With him went his coding genius and his ideas on how to make an impossible concept work.
 
