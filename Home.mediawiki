@@ -17,7 +17,7 @@ An initial fork from PIVX was conducted in 2021 and development started with Blo
 With him went his coding genius and his ideas on how to make an impossible concept work.
 
 BlockMechanic's sudden passing was an immense blow to the project. Hemis did however get back up and persevered. 
-After many meetings the team realized that it would not be able to recreate what Blockmechanic had envisioned.
+After many meetings the team realized that it would not be able to recreate what BlockMechanic had envisioned.
 The team realized it would have to come up with its own vision of how to tackle the impossible problem it set out to solve.
 
 In 2023 a second fork from PIVX was conducted and development began using these new concepts. 
