@@ -8,7 +8,7 @@ Hemis is a decentralized blockchain that aims to provide a codeless and provable
 
 Development on the project began in 2020, with the express aim to create a blockchain service with an actual real world application. 
 This aim was born from the myriad of blockchain projects that currently occupy the landscape. 
-Most have no application whatsoever and either serve as an investment vehicle or are a downrigh scam.
+Most have no application whatsoever and either serve as an investment vehicle or are a downright scam.
 
 Daniel Ames and Fabian Olesen assembled a team to take up the challenge. 
 
