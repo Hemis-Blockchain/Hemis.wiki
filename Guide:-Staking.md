@@ -83,7 +83,7 @@ Ensure that the wallet that contains your Hemis tokens is open and syncronised.
 
 **Step 2 (Setup your VPS):**
 
-Start a VPS instance with your chosen provider. You’ll need 1GB of memory and Ubuntu 22 or 23.
+Start a VPS instance with your chosen provider. You’ll need 2GB of memory and Ubuntu 22 or 23.
 
 Log in to your VPS and paste the following command:
 `wget https://raw.githubusercontent.com/Hemis-Blockchain/Hemis/main/vps-install.sh && bash vps-install.sh`
