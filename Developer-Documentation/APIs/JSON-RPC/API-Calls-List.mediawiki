@@ -258,7 +258,7 @@ Then the importsaplingviewingkey can be used with this output. Requires wallet p
 |-
 | <code>getnewaddress</code> || [label] || Returns a new Hemis address for receiving payments.  If [label] is specified payments received with the address will be credited to [label]. || Y
 |-
-| <code>getnewshieldaddress</code> || [label] || ????????????????????? || Y
+| <code>getnewshieldaddress</code> || [label] || Shield addresses are disbled for Hemis || Y
 |-
 | <code>getnewstakingaddress</code> || [label] || generates a new staking address || N
 |-
@@ -308,11 +308,11 @@ Then the importsaplingviewingkey can be used with this output. Requires wallet p
 |-
 | <code>listreceivedbylabel</code> || [minconf=1] [includeempty=false] [includeWatchonly=false] || List balances by label. || N
 |-
-| <code>listreceivedbyshieldaddress</code> || &lt;address&gt; [minconf=1] || ?????????????? || N
+| <code>listreceivedbyshieldaddress</code> || &lt;address&gt; [minconf=1] || Shield addresses are disabled for Hemis || N
 |-
-| <code>listshieldaddress</code> || [include_watchonly] || ?????????????? || N
+| <code>listshieldaddress</code> || [include_watchonly] || Shield addresses are disabled for Hemis || N
 |-
-| <code>listshieldunspent</code> || [minconf=1] [maxconf=1] [include_watchonly] [&lt;shieldaddress&gt;,...] || ?????????????? || N
+| <code>listshieldunspent</code> || [minconf=1] [maxconf=1] [include_watchonly] [&lt;shieldaddress&gt;,...] || Shield addresses are disabled for Hemis || N
 |-
 | <code>listsinceblock</code> || [blockhash] [target-confirmations] [includeWatchonly=false] || Get all transactions in blocks since block [blockhash], or all transactions if omitted. || N
 |-
