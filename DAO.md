@@ -23,7 +23,7 @@ If there are more proposals passing than there is funds available, proposals wit
 
 Payout happens once a month with a so-called 'superblock'. This 'superblock' mints all the tokens for the accepted proposals and pays them out.
 
-##How much funds is available?
+## How much funds is available?
 
 Hemis reserves 10% of all block rewards for the DAO. This means that the block rewards will be as following post DAO launch:
 
@@ -34,6 +34,6 @@ DAO budget: 10% = 0.535 per block
 This puts the total monthly DAO budget at around 23k HMS every month. The superblock creates tokens for proposals up to this maximum. 
 If there are not enough proposals to fill the budget, tokens will not be created and there is no 'carry-over' to the next cycle.
 
-##How do I create a proposal?
+## How do I create a proposal?
 
 We made proposals easy by allowing it to be done through the GUI wallet. A seperate guide will be made available once new the wallet is released.
