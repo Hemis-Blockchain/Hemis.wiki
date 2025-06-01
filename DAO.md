@@ -36,4 +36,4 @@ If there are not enough proposals to fill the budget, tokens will not be created
 
 ## How do I create a proposal?
 
-We made submitting proposals easy by allowing it to be done through the GUI wallet. A seperate guide will be made available once new the wallet is released.
+We made submitting proposals easy by allowing it to be done through the GUI wallet. A separate guide will be made available once new the wallet is released.
