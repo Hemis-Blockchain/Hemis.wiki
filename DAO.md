@@ -27,9 +27,9 @@ Payout happens once a month with a so-called 'superblock'. This 'superblock' min
 
 Hemis reserves 10% of all block rewards for the DAO. This means that the block rewards will be as following post DAO launch:
 
-`Staking rewards: 40% = 2.14 per block`
-`Gamemaster rewards: 50% = 2.675 per block`
-`DAO budget: 10% = 0.535 per block`
+Staking rewards: 40% = 2.14 per block\
+Gamemaster rewards: 50% = 2.675 per block\
+DAO budget: 10% = 0.535 per block
 
 This puts the total monthly DAO budget at around 23k HMS every month. The superblock creates tokens for proposals up to this maximum. 
 If there are not enough proposals to fill the budget, tokens will not be created and there is no 'carry-over' to the next cycle.
