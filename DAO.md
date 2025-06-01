@@ -16,7 +16,7 @@ We will obviously still be around and we'll try our best at continued developmen
 
 ## How does it work?
 
-Anyone on the network can submit a funding proposal. This can be done either through the GUI wallet or through the command line for a fee of 25 HMS. 
+Anyone on the network can submit a funding proposal. This can be done either through the GUI wallet or through the command line, for a fee of 25 HMS. 
 These proposals are then voted on by the Gamemasters in the network. Proposals that pass the vote will be funded. 
 A proposal needs 5% of all Gamemasters voting and needs a majority vote to pass.
 If there are more proposals passing than there is funds available, proposals with the most votes will take priority.
