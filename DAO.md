@@ -3,7 +3,7 @@
 DAO is an abbreviation for Decentralized Autonomous Organization. 
 Our version of the DAO was first implemented by DASH. And the core idea is that a portion of monthly block rewards is reserved for initiatives that support the project, theoretically making development self-funded.
 
-For more reading on the theory behind the DAO I would like to refer you to [https://pivx.org/governance](PIVX) and [DASH](https://docs.dash.org/en/stable/docs/user/governance/index.html). 
+For more reading on the theory behind the DAO I would like to refer you to (https://pivx.org/governance)[PIVX] and [DASH](https://docs.dash.org/en/stable/docs/user/governance/index.html). 
 A lot has been written on the subject and Hemis essentially uses the same system as its predecessors.
 
 ## Why a DAO?
