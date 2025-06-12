@@ -6,7 +6,7 @@ You can also make a proposal through the command line. Please refer to the [API 
 
 # How to make a proposal
 
-The Hemis DAO reserves around 21000 HMS tokens each month for community made funding proposals. To make your own proposal you click the **DAO** button in your wallet and click **Create Proposal** on the top right (your wallet must be unlocked.
+The Hemis DAO reserves around 21000 HMS tokens each month for community made funding proposals. To make your own proposal you click the **DAO** button in your wallet and click **Create Proposal** on the top right (your wallet must be unlocked.)
 
 ![afbeelding](https://github.com/user-attachments/assets/0991ee7c-108b-404d-ad47-7c30f248ef4a)
 
