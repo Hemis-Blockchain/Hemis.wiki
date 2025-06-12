@@ -14,7 +14,7 @@ A screen will pop up, asking you for the name of your proposal and for a link. Y
 
 ![afbeelding](https://github.com/user-attachments/assets/ab6007a6-bbc0-4e2f-8fd5-93be5e947a76)
 
-On the next screen we see the payment information. Here you fill in the address the tokens should be sent to (your address) and the amount. There is another dropdown that lets you select a number of months but you can just leave it at 1. This is for when you want a recurring payment to happen for your proposal for whatever reason.
+On the next screen we see the payment information. Here you fill in the address the tokens should be sent to (your address) and the amount. There is another dropdown that lets you select a number of months but you can usually just leave it at 1. This is for when you want a recurring payment to happen for your proposal for whatever reason.
 
 ![afbeelding](https://github.com/user-attachments/assets/112e9c87-ed7d-4d45-8006-75cba9cd9eaf)
 
