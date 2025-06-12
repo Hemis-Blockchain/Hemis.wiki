@@ -6,11 +6,11 @@ You can also make a proposal through the command line. Please refer to the [API 
 
 # How to make a proposal
 
-The Hemis DAO reserves around 21000 HMS tokens each month for community made funding proposals. To make your own proposal you click the ``DAO`` button in your wallet and click ``Create Proposal`` on the top right (your wallet must be unlocked.
+The Hemis DAO reserves around 21000 HMS tokens each month for community made funding proposals. To make your own proposal you click the **DAO** button in your wallet and click ``Create Proposal`` on the top right (your wallet must be unlocked.
 
 ![afbeelding](https://github.com/user-attachments/assets/0991ee7c-108b-404d-ad47-7c30f248ef4a)
 
-A screen will pop up, asking you for the name of your proposal and for a link. You can name your proposal whatever you like within a character limit of 20. You can also add a link so you could link to a forum post explaining your proposal and why you want the money. The link has to start with ``http://``.
+A screen will pop up, asking you for the name of your proposal and for a link. You can name your proposal whatever you like within a character limit of 20. You can also add a link. So you could link to a forum post explaining your proposal and why you want the money. The link has to start with **http://**.
 
 ![afbeelding](https://github.com/user-attachments/assets/ab6007a6-bbc0-4e2f-8fd5-93be5e947a76)
 
@@ -18,7 +18,10 @@ On the next screen we see the payment information. Here you fill in the address 
 
 ![afbeelding](https://github.com/user-attachments/assets/112e9c87-ed7d-4d45-8006-75cba9cd9eaf)
 
-On the next screen you will see a little overview of the proposal you just made. When you click ``Send`` the 25 HMS fee will be deducted from your wallet and your proposal will be submitted to the network for everyone to see and vote upon.
+On the next screen you will see a little overview of the proposal you just made. When you click **Send** the 25 HMS fee will be deducted from your wallet and your proposal will be submitted to the network for everyone to see and vote upon.
+
+![afbeelding](https://github.com/user-attachments/assets/e7050cdb-0909-448d-906a-2e5f34277ec0)
+
 
 # How do I get my proposal passed?
 
