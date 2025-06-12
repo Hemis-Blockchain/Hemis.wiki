@@ -10,7 +10,7 @@ The Hemis DAO reserves around 21000 HMS tokens each month for community made fun
 
 ![afbeelding](https://github.com/user-attachments/assets/0991ee7c-108b-404d-ad47-7c30f248ef4a)
 
-A screen will pop up, asking you for the name of your proposal and for a link. You can name your proposal whatever you like within a character limit of 20. You can also add a link. So you could link to a forum post explaining your proposal and why you want the money. The link has to start with **http://**.
+A screen will pop up, asking you for the name of your proposal and for a link. You can name your proposal whatever you like within a character limit of 20. You can also add a link. So you could link to a forum post explaining your proposal and why you want the money. The link has to start with **https://**.
 
 ![afbeelding](https://github.com/user-attachments/assets/ab6007a6-bbc0-4e2f-8fd5-93be5e947a76)
 
