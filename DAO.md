@@ -18,7 +18,9 @@ We will obviously still be around and we'll try our best at continued developmen
 
 Anyone on the network can submit a funding proposal. This can be done either through the GUI wallet or through the command line, for a fee of 25 HMS. 
 These proposals are then voted on by the Gamemasters in the network. Proposals that pass the vote will be funded. 
-A proposal needs 5% of all Gamemasters voting and needs a majority vote to pass.
+
+Because we don't want proposals to pass off of just 1 vote there is a quorum in place. A proposal will need a **net Yes** vote of 10%. This means that a proposal will only pass if the difference between **no** and **yes** votes is greater than 10% of all Gamemasters on the network. With 1000 Gamemasters on the network a proposal will only pass if the difference between **no** and **yes** votes is at least 100. Ergo: with 1000 Gamemasters, a proposal that has 90 votes in favour and 0 against will not pass. A proposal that has 130 votes in favour and 20 against will pass. 
+
 If there are more proposals passing than there is funds available, proposals with the most votes will take priority.
 
 Payout happens once a month with a so-called 'superblock'. This 'superblock' mints all the tokens for the accepted proposals and pays them out.
