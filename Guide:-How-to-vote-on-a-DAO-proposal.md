@@ -30,7 +30,7 @@ Thats it. You voted and thats awesome.
 
 If you change your mind about a proposal you can change your vote up till pretty much the last moment. Your vote is not a blockchain transaction, it is just a network message that tells your Gamemaster what to do when the Superblock arrives.
 
-To change your vote you simply just click on the **Vote** button underneath the proposal again. In the pop-up you select **Yes** or *No** like the first time. This time around you will see that rather than **Select Voting Gamemasters** it will say **You have voted with X Gamemasters for this proposal. Change votes**. Simply click the button and select your Gamemasters. Press "Vote" again and a new vote will be sent out that overrides your previous vote. Note that it may take up to an hour before you are allowed to cast a new vote.
+To change your vote you simply just click on the **Vote** button underneath the proposal again. In the pop-up you select **Yes** or **No** like the first time. This time around you will see that rather than **Select Voting Gamemasters** it will say **You have voted with X Gamemasters for this proposal. Change votes**. Simply click the button and select your Gamemasters. Press "Vote" again and a new vote will be sent out that overrides your previous vote. Note that it may take up to an hour before you are allowed to cast a new vote.
 
 ![afbeelding](https://github.com/user-attachments/assets/89877ee2-f73d-43fd-812f-96f8e834feb7)
 
