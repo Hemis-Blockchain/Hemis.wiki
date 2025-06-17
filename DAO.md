@@ -38,4 +38,4 @@ If there are not enough proposals to fill the budget, tokens will not be created
 
 ## How do I create a proposal?
 
-We made submitting proposals easy by allowing it to be done through the GUI wallet. A separate guide will be made available once the new wallet is released.
+We made submitting proposals easy by allowing it to be done through the GUI wallet. A guide on making proposals can be found [here](https://github.com/Hemis-Blockchain/Hemis/wiki/Guide:-how-to-make-a-DAO-proposal). A guide on how to vote can be found [here](https://github.com/Hemis-Blockchain/Hemis/wiki/Guide:-How-to-vote-on-a-DAO-proposal)
