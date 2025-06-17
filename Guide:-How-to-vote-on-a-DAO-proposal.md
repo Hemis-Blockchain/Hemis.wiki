@@ -1,4 +1,4 @@
-The Hemis Core Team believes democracy to be the highest attainable goal. And with this in mind we have made participating in the DAO as easy as possible. Everything can be done through the GUI client. 
+The Hemis Core Team believes democracy to be cradle of civilization. And with this in mind we have made participating in the DAO as easy as possible. Everything can be done through the GUI client. 
 
 ## How to vote
 
