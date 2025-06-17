@@ -1,6 +1,6 @@
 The Hemis Core Team believes democracy to be the highest attainable goal. And with this in mind we have made participating in the DAO as easy as possible. Everything can be done through the GUI client. 
 
-#How to vote
+## How to vote
 
 In order to vote on community proposals (DAO budget proposals) you need to have at least 1 Gamemaster and your client needs to be synced.
 
@@ -26,7 +26,7 @@ After you are done you click **SELECT VOTES** and you are back in the first pop-
 
 Thats it. You voted and thats awesome.
 
-#How to change your vote
+## How to change your vote
 
 If you change your mind about a proposal you can change your vote up till pretty much the last moment. Your vote is not a blockchain transation, it is just a network message that tells your Gamemaster what to do when the Superblock arrives.
 
@@ -34,7 +34,7 @@ To change your vote you simply just click on the **Vote** button underneath the 
 
 ![afbeelding](https://github.com/user-attachments/assets/89877ee2-f73d-43fd-812f-96f8e834feb7)
 
-#How can I see more information about the vote?
+## How can I see more information about the vote?
 
 The Hemis client gives you a basic overview of how the vote is going. For more information you can click the triple dots next to the proposal name.
 
@@ -44,7 +44,7 @@ If you then click **More Info** you'll get a pop up with some more information o
 
 ![afbeelding](https://github.com/user-attachments/assets/746cf13c-221a-41fa-8a94-7f94a6cd18a6)
 
-#Futher reading
+## Further reading
 
 For some more information on how the Hemis DAO works in the first place please read this intruduction
 
