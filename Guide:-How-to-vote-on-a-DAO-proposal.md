@@ -46,9 +46,9 @@ If you then click **More Info** you'll get a pop up with some more information o
 
 ## Further reading
 
-For some more information on how the Hemis DAO works in the first place please [read this introduction](https://github.com/Hemis-Blockchain/Hemis/wiki/DAO)
+For some more information on how the Hemis DAO works in the first place please [read this introduction](https://github.com/Hemis-Blockchain/Hemis/wiki/DAO).
 
-A guide on how to make a proposal can be found [here](https://github.com/Hemis-Blockchain/Hemis/wiki/Guide:-how-to-make-a-DAO-proposal)
+A guide on how to make a proposal can be found [here](https://github.com/Hemis-Blockchain/Hemis/wiki/Guide:-how-to-make-a-DAO-proposal).
 
 As with everything, you can also vote from the console. Please refer to the [API Calls list](https://github.com/Hemis-Blockchain/Hemis/wiki/API-Calls-List) for the required commands.
 
