@@ -12,7 +12,7 @@ In order to proceed you can click on the **VOTE** button of any proposal that ha
 
 ![afbeelding](https://github.com/user-attachments/assets/2e091287-42d8-4d07-8a3e-d8ef7a3df633)
 
-This is where you cast your actual vote. You either select *yes* or *no* and then click on **Select Voting Gamemasters**
+This is where you cast your actual vote. You either select **Yes** or **No** and then click on **Select Voting Gamemasters**
 
 ![afbeelding](https://github.com/user-attachments/assets/aaaabafa-1502-4724-a9a3-5be9950bbeb1)
 
@@ -28,7 +28,7 @@ Thats it. You voted and thats awesome.
 
 ## How to change your vote
 
-If you change your mind about a proposal you can change your vote up till pretty much the last moment. Your vote is not a blockchain transation, it is just a network message that tells your Gamemaster what to do when the Superblock arrives.
+If you change your mind about a proposal you can change your vote up till pretty much the last moment. Your vote is not a blockchain transaction, it is just a network message that tells your Gamemaster what to do when the Superblock arrives.
 
 To change your vote you simply just click on the **Vote** button underneath the proposal again. In the pop-up you select **Yes** or *No** like the first time. This time around you will see that rather than **Select Voting Gamemasters** it will say **You have voted with X Gamemasters for this proposal. Change votes**. Simply click the button and select your Gamemasters. Press "Vote" again and a new vote will be sent out that overrides your previous vote. Note that it may take up to an hour before you are allowed to cast a new vote.
 
@@ -46,11 +46,11 @@ If you then click **More Info** you'll get a pop up with some more information o
 
 ## Further reading
 
-For some more information on how the Hemis DAO works in the first place please read this intruduction
+For some more information [on how the Hemis DAO works in the first place please read this intruduction](https://github.com/Hemis-Blockchain/Hemis/wiki/DAO)
 
-A guide on how to make a proposal can be found here
+A [guide on how to make a proposal can be found here](https://github.com/Hemis-Blockchain/Hemis/wiki/Guide:-how-to-make-a-DAO-proposal)
 
-As with everything, you can also vote from the console. Please refer to the fdsf for the required commands.
+As with everything, you can also vote from the console. Please refer to the [API Calls list](https://github.com/Hemis-Blockchain/Hemis/wiki/API-Calls-List) for the required commands.
 
 
 
